@@ -1,4 +1,4 @@
-# Nawasena Prima Digital
+# Prima Digital
 
 Top up game (Free Fire, Mobile Legends), paket data semua operator, saldo e-wallet (DANA, OVO, GoPay, ShopeePay), dan token PLN.
 WhatsApp: 082373307270

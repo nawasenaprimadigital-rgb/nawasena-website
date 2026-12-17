@@ -1,5 +1,5 @@
 /* =========================================================
-   DAFTAR PRODUK NAWASENA PRIMA DIGITAL
+   DAFTAR PRODUK PRIMA DIGITAL
    Ubah nama paket & harga di file ini saja. Tampilan pricelist
    dan form order akan otomatis mengikuti.
    Format tiap paket: ["Nama paket", "Harga"]
