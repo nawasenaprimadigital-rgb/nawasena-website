@@ -84,14 +84,8 @@ html,body{overflow-x:clip}
 footer{position:relative;z-index:1}
 
 /* ===== LOGO TRANSPARAN ===== */
-.brand{display:flex;align-items:center;gap:10px;color:#0D2563;text-decoration:none}
-.brand img,footer .brand img{width:auto;height:46px;object-fit:contain}
-.brand span{display:flex;flex-direction:column;line-height:1}
-.brand b{font-size:20px;letter-spacing:4px;font-weight:800;color:#0D2563}
-.brand small{font-size:11px;letter-spacing:5.5px;font-weight:700;color:#B8985B;margin-top:4px}
-footer .brand{margin-right:0}
-.logo-card{width:300px;max-width:78%;padding:44px 40px;border-radius:36px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 70px #4c1d9526,inset 0 1px 0 #fff}
-.logo-card img{border-radius:0;filter:drop-shadow(0 10px 18px #0d256322)}
-.hero-logo::before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#c4b5fd 0%,#93c5fd 45%,transparent 70%);filter:blur(30px);opacity:.7}
-.hero-logo>*{position:relative}.hero-logo .float{position:absolute}
-@media(max-width:600px){.brand img{height:40px}.brand b{font-size:17px;letter-spacing:3px}.brand small{font-size:10px;letter-spacing:4.5px}}
+.brand img{width:auto;height:60px;object-fit:contain}
+footer img{width:auto;height:55px;object-fit:contain}
+.logo-card{width:240px;max-width:70%;padding:0;border-radius:0;background:none;box-shadow:none}
+.logo-card img{border-radius:0;filter:drop-shadow(0 18px 28px #0d256329)}
+.f1{top:2%;left:0}
