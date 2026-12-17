@@ -53,7 +53,7 @@ const cocokOperator = (op, sub) => op === sub || (op === "Telkomsel" && sub === 
 let kat = KATEGORI[0], sub = Object.keys(kat.data)[0], durasi = "", kata = "";
 
 function renderKategori() {
-  $("kategori").innerHTML = KATEGORI.map(k => `<button type="button" class="kat${k === kat ? " on" : ""}" data-k="${k.id}"><img src="${k.banner}?v=3" alt=""><span><b>${k.ikon} ${k.nama}</b><small>${hitung(k.data)} paket</small></span></button>`).join("");
+  $("kategori").innerHTML = KATEGORI.map(k => `<button type="button" class="kat${k === kat ? " on" : ""}" data-k="${k.id}"><img src="${k.banner}?v=4" alt=""><span><b>${k.ikon} ${k.nama}</b><small>${hitung(k.data)} paket</small></span></button>`).join("");
 }
 function renderSub() {
   const subs = Object.keys(kat.data);
