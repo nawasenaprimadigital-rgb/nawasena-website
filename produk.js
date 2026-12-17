@@ -195,23 +195,23 @@ const PAKET_DATA = {
   },
   "by.U": {
     "Harian & Mingguan": [
-      ["Jajan 10GB 1 Hari", "Rp14.000"],
-      ["Jajan 6GB 3 Hari", "Rp15.000"],
-      ["Jajan 7GB 2 Hari", "Rp15.000"],
-      ["Jajan 8GB 3 Hari", "Rp16.000"],
-      ["Jajan 10GB 5 Hari", "Rp20.000"],
-      ["Jajan 13GB 5 Hari", "Rp23.000"],
-      ["Jajan 10GB 7 Hari", "Rp24.000"],
-      ["Jajan 14GB 7 Hari", "Rp28.000"],
+      ["Jajan 10GB 1 Hari", "Rp9.000"],
+      ["Jajan 6GB 3 Hari", "Rp13.000"],
+      ["Jajan 7GB 2 Hari", "Rp12.000"],
+      ["Jajan 8GB 3 Hari", "Rp14.000"],
+      ["Jajan 10GB 5 Hari", "Rp18.000"],
+      ["Jajan 13GB 5 Hari", "Rp20.500"],
+      ["Jajan 10GB 7 Hari", "Rp21.000"],
+      ["Jajan 14GB 7 Hari", "Rp23.000"],
       ["Jajan 7GB 14 Hari", "Rp30.000"],
-      ["Jajan 12GB 14 Hari", "Rp33.000"]
+      ["Jajan 12GB 14 Hari", "Rp29.000"]
     ],
     "Bulanan (28 Hari)": [
-      ["Jajan 7GB 28 Hari", "Rp40.000"],
-      ["Jajan 10GB 28 Hari", "Rp51.000"],
-      ["Jajan 15GB 28 Hari", "Rp57.000"],
-      ["Jajan 30GB 28 Hari", "Rp83.000"],
-      ["Jajan 65GB 28 Hari", "Rp108.000"]
+      ["Jajan 7GB 28 Hari", "Rp39.000"],
+      ["Jajan 10GB 28 Hari", "Rp44.000"],
+      ["Jajan 15GB 28 Hari", "Rp50.000"],
+      ["Jajan 30GB 28 Hari", "Rp74.000"],
+      ["Jajan 65GB 28 Hari", "Rp98.000"]
     ]
   },
   "Smartfren": {
