@@ -209,11 +209,11 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 @media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,#1f2b48 12%,rgba(31,43,72,.6) 30%,rgba(31,43,72,0) 50%),url("kat-game-bg.png?v=2") 100% 45%/auto 88% no-repeat,#1f2b48 !important}}
 
 /* ===== KARTU GAME: ungu glitch ===== */
-.kat.k-game,.kat.k-game.on{background:linear-gradient(90deg,rgba(59,7,100,.75) 0%,rgba(76,29,149,.25) 40%,rgba(76,29,149,0) 60%),url("kat-game-kolase.png?v=1") right -4px top 4px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#6d28d9 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(90deg,rgba(59,7,100,.75) 0%,rgba(76,29,149,.25) 40%,rgba(76,29,149,0) 60%),url("kat-game-kolase.png?v=1") right -4px top 4px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat.k-game{border-color:rgba(255,255,255,.25)}
 .kat.k-game .ktxt b{text-shadow:0 2px 10px rgba(40,0,80,.6)}
 .kat.k-game .ktxt em{color:rgba(255,255,255,.85)}
-@media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 14px/auto 72% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#6d28d9 !important}}
+@media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 14px/auto 72% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}}
 
 /* ===== KARTU PAKET DATA: wifi kaca + latar warna-warni ===== */
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.5) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 6px/auto 82% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
@@ -228,7 +228,7 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat .k3d{top:10px;height:86px;max-width:58%}
 .kat.k-ewallet .k3d{height:76px}
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 62% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
-.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#6d28d9 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat .ktxt b{max-width:100%}
 }
 
@@ -239,18 +239,18 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat .ktxt{z-index:2}
 .kat .ktxt b{white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.45)}
 .kat .ktxt em{text-shadow:0 1px 6px rgba(0,0,0,.4)}
-.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#6d28d9 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 64% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
 @media(max-width:600px){.kat{height:128px}.kat .k3d{top:10px;height:86px;max-width:58%}.kat.k-ewallet .k3d{height:76px}.kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 62% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}}
 /* ===== KARTU E-WALLET: dompet + keranjang kaca, latar biru-ungu-hijau-oranye ===== */
-.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(30,10,80,.55) 0%,rgba(30,10,80,0) 50%),url("kat-ewallet-kolase.png?v=1") right 4px top 10px/auto 80% no-repeat,url("kat-ewallet-bg.jpg?v=1") center/cover no-repeat,#6d28d9 !important}
+.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(3,45,60,.55) 0%,rgba(3,45,60,0) 50%),url("kat-ewallet-kolase.png?v=1") right 4px top 10px/auto 80% no-repeat,url("kat-ewallet-bg.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat.k-ewallet{border-color:rgba(255,255,255,.3)}
 .kat.k-ewallet .k3d{display:none}
 .kat.k-ewallet .ktxt em{color:rgba(255,255,255,.9)}
-@media(max-width:600px){.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(30,10,80,.6) 0%,rgba(30,10,80,0) 50%),url("kat-ewallet-kolase.png?v=1") right 2px top 12px/auto 72% no-repeat,url("kat-ewallet-bg.jpg?v=1") center/cover no-repeat,#6d28d9 !important}}
+@media(max-width:600px){.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(3,45,60,.6) 0%,rgba(3,45,60,0) 50%),url("kat-ewallet-kolase.png?v=1") right 2px top 12px/auto 72% no-repeat,url("kat-ewallet-bg.jpg?v=2") center/cover no-repeat,#0d9488 !important}}
 /* ===== KARTU TOKEN PLN: petir emas, latar kuning-merah-biru ===== */
-.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(60,10,10,.5) 0%,rgba(60,10,10,0) 50%),url("kat-pln-lampu.png?v=1") right 14px top 8px/auto 90% no-repeat,url("kat-pln-bg.jpg?v=1") center/cover no-repeat,#dc2626 !important}
+.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(110,40,0,.5) 0%,rgba(110,40,0,0) 50%),url("kat-pln-lampu.png?v=1") right 14px top 8px/auto 90% no-repeat,url("kat-pln-bg.jpg?v=2") center/cover no-repeat,#f97316 !important}
 .kat.k-pln{border-color:rgba(255,255,255,.3)}
 .kat.k-pln .k3d{display:none}
 .kat.k-pln .ktxt em{color:rgba(255,255,255,.9)}
-@media(max-width:600px){.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(60,10,10,.55) 0%,rgba(60,10,10,0) 50%),url("kat-pln-lampu.png?v=1") right 8px top 10px/auto 84% no-repeat,url("kat-pln-bg.jpg?v=1") center/cover no-repeat,#dc2626 !important}}
+@media(max-width:600px){.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(110,40,0,.55) 0%,rgba(110,40,0,0) 50%),url("kat-pln-lampu.png?v=1") right 8px top 10px/auto 84% no-repeat,url("kat-pln-bg.jpg?v=2") center/cover no-repeat,#f97316 !important}}
