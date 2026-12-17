@@ -248,3 +248,9 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat.k-ewallet .k3d{display:none}
 .kat.k-ewallet .ktxt em{color:rgba(255,255,255,.9)}
 @media(max-width:600px){.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(30,10,80,.6) 0%,rgba(30,10,80,0) 50%),url("kat-ewallet-kolase.png?v=1") right 2px top 12px/auto 72% no-repeat,url("kat-ewallet-bg.jpg?v=1") center/cover no-repeat,#6d28d9 !important}}
+/* ===== KARTU TOKEN PLN: petir emas, latar kuning-merah-biru ===== */
+.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(60,10,10,.5) 0%,rgba(60,10,10,0) 50%),url("kat-pln-petir.png?v=1") right 14px top 8px/auto 88% no-repeat,url("kat-pln-bg.jpg?v=1") center/cover no-repeat,#dc2626 !important}
+.kat.k-pln{border-color:rgba(255,255,255,.3)}
+.kat.k-pln .k3d{display:none}
+.kat.k-pln .ktxt em{color:rgba(255,255,255,.9)}
+@media(max-width:600px){.kat.k-pln,.kat.k-pln.on{background:linear-gradient(0deg,rgba(60,10,10,.55) 0%,rgba(60,10,10,0) 50%),url("kat-pln-petir.png?v=1") right 12px top 10px/auto 80% no-repeat,url("kat-pln-bg.jpg?v=1") center/cover no-repeat,#dc2626 !important}}
