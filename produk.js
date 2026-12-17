@@ -9,8 +9,8 @@
 
 /* Tampilkan atau sembunyikan produk di web (true = tampil, false = sembunyi) */
 const TAMPILKAN = {
-  ewallet: false, // aktifkan setelah harga e-wallet asli dimasukkan
-  pln: false      // aktifkan setelah harga token PLN asli dimasukkan
+  ewallet: true,
+  pln: true
 };
 
 const PAKET_DATA = {
@@ -191,52 +191,52 @@ const PAKET_DATA = {
   }
 };
 
-/* Harga e-wallet = nominal saldo + biaya admin */
+/* Harga e-wallet = nominal saldo + biaya admin Rp3.000 */
 const E_WALLET = {
   "DANA": [
-    ["Saldo Rp10.000", "Rp11.500"],
-    ["Saldo Rp20.000", "Rp21.500"],
-    ["Saldo Rp25.000", "Rp26.500"],
-    ["Saldo Rp50.000", "Rp51.500"],
-    ["Saldo Rp100.000", "Rp101.500"],
-    ["Saldo Rp200.000", "Rp201.500"],
-    ["Saldo Rp500.000", "Rp501.500"]
+    ["Saldo Rp10.000", "Rp13.000"],
+    ["Saldo Rp20.000", "Rp23.000"],
+    ["Saldo Rp25.000", "Rp28.000"],
+    ["Saldo Rp50.000", "Rp53.000"],
+    ["Saldo Rp100.000", "Rp103.000"],
+    ["Saldo Rp200.000", "Rp203.000"],
+    ["Saldo Rp500.000", "Rp503.000"]
   ],
   "OVO": [
-    ["Saldo Rp10.000", "Rp11.500"],
-    ["Saldo Rp20.000", "Rp21.500"],
-    ["Saldo Rp25.000", "Rp26.500"],
-    ["Saldo Rp50.000", "Rp51.500"],
-    ["Saldo Rp100.000", "Rp101.500"],
-    ["Saldo Rp200.000", "Rp201.500"],
-    ["Saldo Rp500.000", "Rp501.500"]
+    ["Saldo Rp10.000", "Rp13.000"],
+    ["Saldo Rp20.000", "Rp23.000"],
+    ["Saldo Rp25.000", "Rp28.000"],
+    ["Saldo Rp50.000", "Rp53.000"],
+    ["Saldo Rp100.000", "Rp103.000"],
+    ["Saldo Rp200.000", "Rp203.000"],
+    ["Saldo Rp500.000", "Rp503.000"]
   ],
   "GoPay": [
-    ["Saldo Rp10.000", "Rp11.500"],
-    ["Saldo Rp20.000", "Rp21.500"],
-    ["Saldo Rp25.000", "Rp26.500"],
-    ["Saldo Rp50.000", "Rp51.500"],
-    ["Saldo Rp100.000", "Rp101.500"],
-    ["Saldo Rp200.000", "Rp201.500"],
-    ["Saldo Rp500.000", "Rp501.500"]
+    ["Saldo Rp10.000", "Rp13.000"],
+    ["Saldo Rp20.000", "Rp23.000"],
+    ["Saldo Rp25.000", "Rp28.000"],
+    ["Saldo Rp50.000", "Rp53.000"],
+    ["Saldo Rp100.000", "Rp103.000"],
+    ["Saldo Rp200.000", "Rp203.000"],
+    ["Saldo Rp500.000", "Rp503.000"]
   ],
   "ShopeePay": [
-    ["Saldo Rp10.000", "Rp11.500"],
-    ["Saldo Rp20.000", "Rp21.500"],
-    ["Saldo Rp25.000", "Rp26.500"],
-    ["Saldo Rp50.000", "Rp51.500"],
-    ["Saldo Rp100.000", "Rp101.500"],
-    ["Saldo Rp200.000", "Rp201.500"],
-    ["Saldo Rp500.000", "Rp501.500"]
+    ["Saldo Rp10.000", "Rp13.000"],
+    ["Saldo Rp20.000", "Rp23.000"],
+    ["Saldo Rp25.000", "Rp28.000"],
+    ["Saldo Rp50.000", "Rp53.000"],
+    ["Saldo Rp100.000", "Rp103.000"],
+    ["Saldo Rp200.000", "Rp203.000"],
+    ["Saldo Rp500.000", "Rp503.000"]
   ]
 };
 
-/* Harga token = nominal token + biaya admin */
+/* Harga token = nominal token + biaya admin Rp3.500 */
 const TOKEN_PLN = [
-  ["Token Rp20.000", "Rp22.500"],
-  ["Token Rp50.000", "Rp52.500"],
-  ["Token Rp100.000", "Rp102.500"],
-  ["Token Rp200.000", "Rp202.500"],
-  ["Token Rp500.000", "Rp502.500"],
-  ["Token Rp1.000.000", "Rp1.002.500"]
+  ["Token Rp20.000", "Rp23.500"],
+  ["Token Rp50.000", "Rp53.500"],
+  ["Token Rp100.000", "Rp103.500"],
+  ["Token Rp200.000", "Rp203.500"],
+  ["Token Rp500.000", "Rp503.500"],
+  ["Token Rp1.000.000", "Rp1.003.500"]
 ];
