@@ -290,3 +290,4 @@ footer p{color:#334155 !important}
 .bank-logo{display:block;overflow:hidden}
 .bank-logo img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain}
 @media(max-width:600px){.bank{gap:9px !important}.bank h3{font-size:14.5px}.bank button{padding:7px 8px}}
+.bank-logo,.bank-logo.bca,.bank-logo.bri{background:transparent !important;box-shadow:none !important;padding:0 !important;border-radius:0}
