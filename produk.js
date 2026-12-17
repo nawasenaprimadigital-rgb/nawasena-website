@@ -7,6 +7,12 @@
    (misalnya "Harian & Mingguan" dan "Bulanan (28 Hari)").
    ========================================================= */
 
+/* Tampilkan atau sembunyikan produk di web (true = tampil, false = sembunyi) */
+const TAMPILKAN = {
+  ewallet: false, // aktifkan setelah harga e-wallet asli dimasukkan
+  pln: false      // aktifkan setelah harga token PLN asli dimasukkan
+};
+
 const PAKET_DATA = {
   "Telkomsel": {
     "Harian & Mingguan": [
