@@ -149,8 +149,8 @@ $("ckForm").addEventListener("submit", e => {
     "",
     `*${pesanan.produk} — ${pesanan.nama}*`,
     `${$("ckLabel").textContent}: ${t}`,
-    `Bayar: ${b ? b.id : "Tanya CS"}`,
-    `Total: ${total}`,
+    `Metode Pembayaran: ${b ? b.id : "Tanya CS"}`,
+    `Total Harga: ${total}`,
     "",
     "Terima kasih 🙏"
   ].join("\n");
