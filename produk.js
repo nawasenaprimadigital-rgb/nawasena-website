@@ -3,65 +3,186 @@
    Ubah nama paket & harga di file ini saja. Tampilan pricelist
    dan form order akan otomatis mengikuti.
    Format tiap paket: ["Nama paket", "Harga"]
+   Paket data dikelompokkan per operator, lalu per kategori
+   (misalnya "Harian & Mingguan" dan "Bulanan (28 Hari)").
    ========================================================= */
 
 const PAKET_DATA = {
-  "Telkomsel": [
-    ["Kuota 2GB / 30 Hari", "Rp25.000"],
-    ["Kuota 5GB / 30 Hari", "Rp45.000"],
-    ["Kuota 10GB / 30 Hari", "Rp75.000"],
-    ["Kuota 15GB / 30 Hari", "Rp100.000"],
-    ["Kuota 25GB / 30 Hari", "Rp140.000"],
-    ["Kuota 50GB / 30 Hari", "Rp210.000"]
-  ],
-  "Indosat": [
-    ["Kuota 3GB / 30 Hari", "Rp20.000"],
-    ["Kuota 7GB / 30 Hari", "Rp35.000"],
-    ["Kuota 15GB / 30 Hari", "Rp60.000"],
-    ["Kuota 25GB / 30 Hari", "Rp85.000"],
-    ["Kuota 40GB / 30 Hari", "Rp120.000"],
-    ["Kuota 75GB / 30 Hari", "Rp180.000"]
-  ],
-  "XL": [
-    ["Kuota 3GB / 30 Hari", "Rp22.000"],
-    ["Kuota 6GB / 30 Hari", "Rp38.000"],
-    ["Kuota 12GB / 30 Hari", "Rp65.000"],
-    ["Kuota 20GB / 30 Hari", "Rp90.000"],
-    ["Kuota 35GB / 30 Hari", "Rp125.000"],
-    ["Kuota 60GB / 30 Hari", "Rp175.000"]
-  ],
-  "Axis": [
-    ["Kuota 2GB / 30 Hari", "Rp15.000"],
-    ["Kuota 5GB / 30 Hari", "Rp28.000"],
-    ["Kuota 10GB / 30 Hari", "Rp45.000"],
-    ["Kuota 20GB / 30 Hari", "Rp75.000"],
-    ["Kuota 30GB / 30 Hari", "Rp100.000"],
-    ["Kuota 50GB / 30 Hari", "Rp140.000"]
-  ],
-  "Three (Tri)": [
-    ["Kuota 3GB / 30 Hari", "Rp18.000"],
-    ["Kuota 6GB / 30 Hari", "Rp30.000"],
-    ["Kuota 12GB / 30 Hari", "Rp50.000"],
-    ["Kuota 25GB / 30 Hari", "Rp80.000"],
-    ["Kuota 42GB / 30 Hari", "Rp115.000"],
-    ["Kuota 65GB / 30 Hari", "Rp150.000"]
-  ],
-  "by.U": [
-    ["Kuota 3GB / 30 Hari", "Rp17.000"],
-    ["Kuota 6GB / 30 Hari", "Rp30.000"],
-    ["Kuota 10GB / 30 Hari", "Rp45.000"],
-    ["Kuota 20GB / 30 Hari", "Rp75.000"],
-    ["Kuota 30GB / 30 Hari", "Rp100.000"],
-    ["Kuota 50GB / 30 Hari", "Rp145.000"]
-  ],
-  "Smartfren": [
-    ["Kuota 4GB / 30 Hari", "Rp20.000"],
-    ["Kuota 8GB / 30 Hari", "Rp35.000"],
-    ["Kuota 15GB / 30 Hari", "Rp60.000"],
-    ["Kuota 30GB / 30 Hari", "Rp95.000"],
-    ["Kuota 45GB / 30 Hari", "Rp125.000"],
-    ["Kuota 70GB / 30 Hari", "Rp165.000"]
-  ]
+  "Telkomsel": {
+    "Harian & Mingguan": [
+      ["Telkomsel 1GB 1 Hari", "Rp15.000"],
+      ["Telkomsel 1GB 3 Hari", "Rp17.000"],
+      ["Telkomsel 3GB 1 Hari", "Rp18.000"],
+      ["Telkomsel 3GB 3 Hari", "Rp23.000"],
+      ["Telkomsel 3GB 5 Hari", "Rp24.000"],
+      ["Telkomsel 2GB 7 Hari", "Rp21.000"],
+      ["Telkomsel 3GB 7 Hari", "Rp23.000"],
+      ["Telkomsel 5GB 7 Hari", "Rp32.000"],
+      ["Telkomsel 7GB 7 Hari", "Rp35.000"],
+      ["Telkomsel 10GB 7 Hari", "Rp55.000"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["Telkomsel 1GB 28 Hari", "Rp16.000"],
+      ["Telkomsel 5GB 28 Hari", "Rp49.000"],
+      ["Telkomsel 7GB 28 Hari", "Rp53.000"],
+      ["Telkomsel 10GB 28 Hari", "Rp58.000"],
+      ["Telkomsel 12GB 28 Hari", "Rp62.000"],
+      ["Telkomsel 15GB 28 Hari", "Rp72.000"],
+      ["Telkomsel 20GB 28 Hari", "Rp89.000"],
+      ["Telkomsel 25GB 28 Hari", "Rp99.000"],
+      ["Telkomsel 30GB 28 Hari", "Rp105.000"],
+      ["Telkomsel 35GB 28 Hari", "Rp115.000"],
+      ["Telkomsel 50GB 28 Hari", "Rp139.000"],
+      ["Telkomsel 100GB 28 Hari", "Rp249.000"]
+    ]
+  },
+  "Indosat": {
+    "Harian & Mingguan": [
+      ["Freedom 7GB 1 Hari", "Rp13.500"],
+      ["Freedom 9GB 2 Hari", "Rp18.000"],
+      ["Freedom 4GB 3 Hari", "Rp19.000"],
+      ["Freedom 10GB 3 Hari", "Rp22.000"],
+      ["Freedom 6GB 5 Hari", "Rp25.000"],
+      ["Freedom 8GB 5 Hari", "Rp26.000"],
+      ["Freedom 10GB 5 Hari", "Rp30.000"],
+      ["Freedom 5GB 7 Hari", "Rp26.000"],
+      ["Freedom 13GB 7 Hari", "Rp33.500"],
+      ["Freedom 8GB 14 Hari", "Rp38.000"],
+      ["Freedom 22GB 7 Hari", "Rp40.500"],
+      ["Freedom 12GB 14 Hari", "Rp43.500"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["Freedom 7GB 28 Hari", "Rp40.000"],
+      ["Freedom 9GB 28 Hari", "Rp48.000"],
+      ["Freedom 10GB 28 Hari", "Rp49.000"],
+      ["Freedom 15GB 28 Hari", "Rp66.000"],
+      ["Freedom 22GB 28 Hari", "Rp71.000"],
+      ["Freedom 28GB 28 Hari", "Rp78.000"],
+      ["Freedom 30GB 28 Hari", "Rp88.000"],
+      ["Freedom 36GB 28 Hari", "Rp89.000"],
+      ["Freedom 45GB 28 Hari", "Rp103.000"],
+      ["Freedom 66GB 28 Hari", "Rp113.000"],
+      ["Freedom 100GB 28 Hari", "Rp128.000"],
+      ["Freedom 150GB 28 Hari", "Rp165.000"]
+    ]
+  },
+  "XL": {
+    "Harian & Mingguan": [
+      ["FlexMini 3GB 1 Hari", "Rp18.000"],
+      ["FlexMini 10GB 1 Hari", "Rp19.000"],
+      ["FlexMini 6GB 2 Hari", "Rp18.000"],
+      ["FlexMini 4GB 3 Hari", "Rp18.000"],
+      ["FlexMini 6GB 3 Hari", "Rp19.000"],
+      ["FlexMini 4GB 7 Hari", "Rp21.000"],
+      ["FlexMini 6GB 7 Hari", "Rp23.000"],
+      ["FlexMini 7.5GB 7 Hari", "Rp24.000"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["FlexMax 7GB 28 Hari", "Rp45.000"],
+      ["FlexMax 10GB 28 Hari", "Rp51.000"],
+      ["FlexMax 15GB 28 Hari", "Rp61.000"],
+      ["FlexMax 22GB 28 Hari", "Rp71.000"],
+      ["FlexMax 28GB 28 Hari", "Rp81.000"],
+      ["FlexMax 36GB 28 Hari", "Rp91.000"],
+      ["FlexMax 46GB 28 Hari", "Rp101.000"],
+      ["FlexMax 65GB 28 Hari", "Rp112.000"],
+      ["FlexMax 100GB 28 Hari", "Rp144.000"]
+    ]
+  },
+  "Axis": {
+    "Harian & Mingguan": [
+      ["Aigo Mini 8GB 1 Hari", "Rp18.000"],
+      ["Aigo Mini 15GB 1 Hari", "Rp19.000"],
+      ["Aigo Mini 5GB 2 Hari", "Rp19.500"],
+      ["Aigo Mini 7GB 2 Hari", "Rp20.000"],
+      ["Aigo Mini 3GB 3 Hari", "Rp20.000"],
+      ["Aigo Mini 5GB 3 Hari", "Rp21.000"],
+      ["Aigo Mini 9GB 3 Hari", "Rp25.000"],
+      ["Aigo Mini 4GB 5 Hari", "Rp25.000"],
+      ["Aigo Mini 5GB 5 Hari", "Rp25.500"],
+      ["Aigo Mini 4GB 7 Hari", "Rp26.000"],
+      ["Aigo Mini 10GB 7 Hari", "Rp33.000"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["Bronet 3GB 28 Hari", "Rp29.500"],
+      ["Bronet 7GB 28 Hari", "Rp41.000"],
+      ["Bronet 9GB 28 Hari", "Rp47.000"],
+      ["Bronet 10GB 28 Hari", "Rp49.000"],
+      ["Bronet 16GB 28 Hari", "Rp61.000"],
+      ["Bronet 23GB 28 Hari", "Rp68.000"],
+      ["Bronet 30GB 28 Hari", "Rp83.000"],
+      ["Bronet 45GB 28 Hari", "Rp98.000"],
+      ["Bronet 65GB 28 Hari", "Rp108.000"],
+      ["Bronet 100GB 28 Hari", "Rp135.000"],
+      ["Bronet 150GB 28 Hari", "Rp155.000"]
+    ]
+  },
+  "Three (Tri)": {
+    "Harian & Mingguan": [
+      ["Happy 10GB 1 Hari", "Rp20.000"],
+      ["Happy 7GB 2 Hari", "Rp20.500"],
+      ["Happy 10GB 2 Hari", "Rp21.000"],
+      ["Happy 6GB 3 Hari", "Rp19.000"],
+      ["Happy 8GB 3 Hari", "Rp20.000"],
+      ["Happy 11GB 3 Hari", "Rp21.000"],
+      ["Happy 10GB 5 Hari", "Rp28.000"],
+      ["Happy 11GB 5 Hari", "Rp29.000"],
+      ["Happy 6GB 7 Hari", "Rp30.000"],
+      ["Happy 12GB 5 Hari", "Rp31.000"],
+      ["Happy 15GB 7 Hari", "Rp35.000"],
+      ["Happy 8GB 14 Hari", "Rp35.000"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["Happy 7GB 28 Hari", "Rp43.000"],
+      ["Happy 10GB 28 Hari", "Rp50.000"],
+      ["Happy 15GB 28 Hari", "Rp66.000"],
+      ["Happy 18GB 28 Hari", "Rp71.000"],
+      ["Happy 22GB 28 Hari", "Rp75.000"],
+      ["Happy 28GB 28 Hari", "Rp85.000"],
+      ["Happy 30GB 28 Hari", "Rp96.000"],
+      ["Happy 36GB 28 Hari", "Rp98.000"],
+      ["Happy 45GB 28 Hari", "Rp105.000"],
+      ["Happy 65GB 28 Hari", "Rp108.000"],
+      ["Happy 100GB 28 Hari", "Rp130.000"]
+    ]
+  },
+  "by.U": {
+    "Harian & Mingguan": [
+      ["Jajan 10GB 1 Hari", "Rp14.000"],
+      ["Jajan 6GB 3 Hari", "Rp15.000"],
+      ["Jajan 7GB 2 Hari", "Rp15.000"],
+      ["Jajan 8GB 3 Hari", "Rp16.000"],
+      ["Jajan 10GB 5 Hari", "Rp20.000"],
+      ["Jajan 13GB 5 Hari", "Rp23.000"],
+      ["Jajan 10GB 7 Hari", "Rp24.000"],
+      ["Jajan 14GB 7 Hari", "Rp28.000"],
+      ["Jajan 7GB 14 Hari", "Rp30.000"],
+      ["Jajan 12GB 14 Hari", "Rp33.000"]
+    ],
+    "Bulanan (28 Hari)": [
+      ["Jajan 7GB 28 Hari", "Rp40.000"],
+      ["Jajan 10GB 28 Hari", "Rp51.000"],
+      ["Jajan 15GB 28 Hari", "Rp57.000"],
+      ["Jajan 30GB 28 Hari", "Rp83.000"],
+      ["Jajan 65GB 28 Hari", "Rp108.000"]
+    ]
+  },
+  "Smartfren": {
+    "Unlimited Nonstop": [
+      ["Unlimited Nonstop 3GB 14 Hari", "Rp22.000"],
+      ["Unlimited Nonstop 4GB 14 Hari", "Rp22.500"],
+      ["Unlimited Nonstop 5GB 14 Hari", "Rp23.000"],
+      ["Unlimited Nonstop 6GB 28 Hari", "Rp34.000"],
+      ["Unlimited Nonstop 7GB 28 Hari", "Rp34.500"],
+      ["Unlimited Nonstop 10GB 28 Hari", "Rp37.500"],
+      ["Unlimited Nonstop 15GB 28 Hari", "Rp47.500"],
+      ["Unlimited Nonstop 16GB 28 Hari", "Rp50.000"],
+      ["Unlimited Nonstop 20GB 28 Hari", "Rp56.000"],
+      ["Unlimited Nonstop 24GB 28 Hari", "Rp58.000"],
+      ["Unlimited Nonstop 40GB 28 Hari", "Rp75.000"],
+      ["Unlimited Nonstop 100GB 28 Hari", "Rp102.500"]
+    ]
+  }
 };
 
 /* Harga e-wallet = nominal saldo + biaya admin */
