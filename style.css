@@ -242,3 +242,9 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#6d28d9 !important}
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 64% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
 @media(max-width:600px){.kat{height:128px}.kat .k3d{top:10px;height:86px;max-width:58%}.kat.k-ewallet .k3d{height:76px}.kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 62% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}}
+/* ===== KARTU E-WALLET: dompet + keranjang kaca, latar biru-ungu-hijau-oranye ===== */
+.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(30,10,80,.55) 0%,rgba(30,10,80,0) 50%),url("kat-ewallet-kolase.png?v=1") right 4px top 10px/auto 80% no-repeat,url("kat-ewallet-bg.jpg?v=1") center/cover no-repeat,#6d28d9 !important}
+.kat.k-ewallet{border-color:rgba(255,255,255,.3)}
+.kat.k-ewallet .k3d{display:none}
+.kat.k-ewallet .ktxt em{color:rgba(255,255,255,.9)}
+@media(max-width:600px){.kat.k-ewallet,.kat.k-ewallet.on{background:linear-gradient(0deg,rgba(30,10,80,.6) 0%,rgba(30,10,80,0) 50%),url("kat-ewallet-kolase.png?v=1") right 2px top 12px/auto 72% no-repeat,url("kat-ewallet-bg.jpg?v=1") center/cover no-repeat,#6d28d9 !important}}
