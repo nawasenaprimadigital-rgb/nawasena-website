@@ -203,3 +203,7 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat:hover .k3d{transform:translateY(-3px)}
 @media(max-width:600px){.kat .ktxt{bottom:12px}.kat .ktxt b{font-size:15px}.kat .ktxt em{font-size:11px}}
 @media(max-width:600px){.kat .k3d{top:14px;bottom:auto;right:8px;height:70px;max-width:50%}.kat.k-game .k3d{height:56px}.kat.k-ewallet .k3d{height:62px}}
+/* ===== KARTU GAME: latar kumpulan mata uang game ===== */
+.kat.k-game,.kat.k-game.on{background:linear-gradient(90deg,#1f2b48 18%,rgba(31,43,72,.55) 42%,rgba(31,43,72,0) 62%),url("kat-game-bg.png?v=1") right center/cover no-repeat,#1f2b48 !important}
+.kat.k-game .k3d{display:none}
+@media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,#1f2b48 12%,rgba(31,43,72,.6) 30%,rgba(31,43,72,0) 50%),url("kat-game-bg.png?v=1") 85% 60%/auto 96% no-repeat,#1f2b48 !important}}
