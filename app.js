@@ -143,17 +143,17 @@ $("ckForm").addEventListener("submit", e => {
   e.preventDefault();
   const t = $("ckTarget").value.trim(); simpan("pd_t_" + kat.target + "_" + sub, t);
   const b = BANK.find(x => x.id === bank);
-  const text = `Halo Prima Digital 👋
-
-Saya ingin melakukan order:
-
-🛒 Produk: ${pesanan.produk}
-📦 Paket: ${pesanan.nama}
-💰 Harga: ${pesanan.harga}${pesanan.promo ? ` (${pesanan.promo.nama} -${pesanan.promo.diskon}%, harga normal ${pesanan.normal})` : ""}
-🆔 ${$("ckLabel").textContent}: ${t}
-💳 Pembayaran: ${b ? `${b.id} (${b.no} A/N ${b.an})` : "Tanya CS dulu"}
-
-Mohon dibantu proses. Terima kasih.`;
+  const total = pesanan.promo ? `*${pesanan.harga}* _(promo -${pesanan.promo.diskon}%)_` : `*${pesanan.harga}*`;
+  const text = [
+    "Halo Prima Digital, saya mau order 👋",
+    "",
+    `*${pesanan.produk} — ${pesanan.nama}*`,
+    `${$("ckLabel").textContent}: ${t}`,
+    `Bayar: ${b ? b.id : "Tanya CS"}`,
+    `Total: ${total}`,
+    "",
+    "Terima kasih 🙏"
+  ].join("\n");
   window.open("https://wa.me/" + CS + "?text=" + encodeURIComponent(text), "_blank");
 });
 
