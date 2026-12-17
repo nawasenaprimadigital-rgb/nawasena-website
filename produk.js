@@ -138,30 +138,30 @@ const PAKET_DATA = {
   },
   "Axis": {
     "Harian & Mingguan": [
-      ["Aigo Mini 8GB 1 Hari", "Rp18.000"],
-      ["Aigo Mini 15GB 1 Hari", "Rp19.000"],
-      ["Aigo Mini 5GB 2 Hari", "Rp19.500"],
-      ["Aigo Mini 7GB 2 Hari", "Rp20.000"],
-      ["Aigo Mini 3GB 3 Hari", "Rp20.000"],
-      ["Aigo Mini 5GB 3 Hari", "Rp21.000"],
-      ["Aigo Mini 9GB 3 Hari", "Rp25.000"],
-      ["Aigo Mini 4GB 5 Hari", "Rp25.000"],
-      ["Aigo Mini 5GB 5 Hari", "Rp25.500"],
-      ["Aigo Mini 4GB 7 Hari", "Rp26.000"],
-      ["Aigo Mini 10GB 7 Hari", "Rp33.000"]
+      ["Aigo Mini 8GB 1 Hari", "Rp9.000"],
+      ["Aigo Mini 10GB 1 Hari", "Rp9.500"],
+      ["Aigo Mini 15GB 1 Hari", "Rp14.000"],
+      ["Aigo Mini 7GB 2 Hari", "Rp11.000"],
+      ["Aigo Mini 10GB 2 Hari", "Rp14.000"],
+      ["Aigo Mini 7GB 3 Hari", "Rp13.000"],
+      ["Aigo Mini 9GB 3 Hari", "Rp16.000"],
+      ["Aigo Mini 7GB 5 Hari", "Rp15.500"],
+      ["Aigo Mini 7.5GB 7 Hari", "Rp20.500"],
+      ["Aigo Mini 10GB 5 Hari", "Rp18.500"],
+      ["Aigo Mini 14GB 7 Hari", "Rp24.500"],
+      ["Aigo Mini 12GB 14 Hari", "Rp34.500"]
     ],
     "Bulanan (28 Hari)": [
       ["Bronet 3GB 28 Hari", "Rp29.500"],
-      ["Bronet 7GB 28 Hari", "Rp41.000"],
-      ["Bronet 9GB 28 Hari", "Rp47.000"],
-      ["Bronet 10GB 28 Hari", "Rp49.000"],
-      ["Bronet 16GB 28 Hari", "Rp61.000"],
-      ["Bronet 23GB 28 Hari", "Rp68.000"],
-      ["Bronet 30GB 28 Hari", "Rp83.000"],
-      ["Bronet 45GB 28 Hari", "Rp98.000"],
+      ["Bronet 7GB 28 Hari", "Rp36.000"],
+      ["Bronet 10GB 28 Hari", "Rp44.000"],
+      ["Bronet 15GB 28 Hari", "Rp49.000"],
+      ["Bronet 23GB 28 Hari", "Rp64.000"],
+      ["Bronet 30GB 28 Hari", "Rp74.000"],
+      ["Bronet 45GB 28 Hari", "Rp89.000"],
       ["Bronet 65GB 28 Hari", "Rp108.000"],
       ["Bronet 100GB 28 Hari", "Rp135.000"],
-      ["Bronet 150GB 28 Hari", "Rp155.000"]
+      ["Bronet 150GB 28 Hari", "Rp149.000"]
     ]
   },
   "Three (Tri)": {
