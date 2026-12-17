@@ -115,25 +115,28 @@ const PAKET_DATA = {
   },
   "XL": {
     "Harian & Mingguan": [
-      ["FlexMini 3GB 1 Hari", "Rp18.000"],
-      ["FlexMini 10GB 1 Hari", "Rp19.000"],
-      ["FlexMini 6GB 2 Hari", "Rp18.000"],
-      ["FlexMini 4GB 3 Hari", "Rp18.000"],
-      ["FlexMini 6GB 3 Hari", "Rp19.000"],
+      ["FlexMini 3GB 1 Hari", "Rp8.000"],
+      ["FlexMini 10GB 1 Hari", "Rp9.000"],
+      ["FlexMini 6GB 2 Hari", "Rp13.000"],
+      ["FlexMini 4GB 3 Hari", "Rp12.500"],
+      ["FlexMini 6GB 3 Hari", "Rp14.000"],
       ["FlexMini 4GB 7 Hari", "Rp21.000"],
       ["FlexMini 6GB 7 Hari", "Rp23.000"],
       ["FlexMini 7.5GB 7 Hari", "Rp24.000"]
     ],
     "Bulanan (28 Hari)": [
-      ["FlexMax 7GB 28 Hari", "Rp45.000"],
-      ["FlexMax 10GB 28 Hari", "Rp51.000"],
-      ["FlexMax 15GB 28 Hari", "Rp61.000"],
-      ["FlexMax 22GB 28 Hari", "Rp71.000"],
-      ["FlexMax 28GB 28 Hari", "Rp81.000"],
+      ["FlexMax 7GB 28 Hari", "Rp36.000"],
+      ["FlexMax 10GB 28 Hari", "Rp44.000"],
+      ["FlexMax 15GB 28 Hari", "Rp49.000"],
+      ["FlexMax 26GB 28 Hari", "Rp69.000"],
+      ["FlexMax 28GB 28 Hari", "Rp70.000"],
       ["FlexMax 36GB 28 Hari", "Rp91.000"],
-      ["FlexMax 46GB 28 Hari", "Rp101.000"],
+      ["FlexMax 40GB 28 Hari", "Rp79.000"],
+      ["FlexMax 46GB 28 Hari", "Rp85.000"],
+      ["FlexMax 50GB 28 Hari", "Rp88.000"],
       ["FlexMax 65GB 28 Hari", "Rp112.000"],
-      ["FlexMax 100GB 28 Hari", "Rp144.000"]
+      ["FlexMax 100GB 28 Hari", "Rp130.000"],
+      ["FlexMax 150GB 28 Hari", "Rp148.000"]
     ]
   },
   "Axis": {
