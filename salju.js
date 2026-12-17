@@ -7,6 +7,7 @@ const BULAN_SALJU = [12]; // 12 = Desember
   try { bulan = +new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jakarta", month: "numeric" }).format(new Date()) }
   catch (e) { bulan = new Date().getMonth() + 1 }
   if (!BULAN_SALJU.includes(bulan)) return;
+  document.documentElement.classList.add("musim-salju");
 
   const tenang = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)");
   const cv = document.createElement("canvas");
