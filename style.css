@@ -118,3 +118,16 @@ body,button,input,select,textarea{font-family:"Plus Jakarta Sans",system-ui,-app
 .pk em{font-style:normal;align-self:start;justify-self:end;background:#db2777;color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:3px 8px}
 #ckHarga small{display:block;font-size:11px;font-weight:700;color:#db2777;margin-top:2px}
 #ckHarga{text-align:right}
+/* ===== LATAR BERSIH & KONTRAS ===== */
+body{background:#F5F6FA;color:#0f172a}
+.hero,.katalog,.payment{background:transparent}
+.hero{background:#FFFFFF;border-bottom:1px solid #E5E7EB}
+.hero-bg,.hero-logo::before,.katalog::before,.katalog::after,.payment::before{display:none}
+.payment{background:#FFFFFF;border-top:1px solid #E5E7EB}
+.panel{background:#FFFFFF;backdrop-filter:none;box-shadow:0 6px 24px #0f172a0d}
+.bank{background:#F8FAFC;backdrop-filter:none;box-shadow:none}
+.hero p,.head p,.langkah,.stats,.pk i,.grup,.kat small,.hint,.opsi small,.note{color:#475569}
+.stats b{color:#4c1d95}
+.float,a.float{text-shadow:none;color:#0f172a}
+.logo-card img{filter:none}
+.promo-bar{background:#EDE9FE;color:#4c1d95}
