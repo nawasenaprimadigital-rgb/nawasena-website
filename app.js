@@ -143,7 +143,7 @@ Mohon dibantu proses. Terima kasih.`;
 /* ---------- Menu, hero, rekening ---------- */
 document.querySelectorAll("[data-grup]").forEach(el => { if (TAMPILKAN[el.dataset.grup] === false) el.remove() });
 document.querySelectorAll("[data-cat]").forEach(a => a.addEventListener("click", () => pilihKategori(a.dataset.cat)));
-const stat = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
+const stat = (n, l) => `<span><b>${n}</b> ${l}</span>`;
 $("stats").innerHTML = stat(hitung(PAKET_DATA) + "+", "Paket Data") + stat(Object.keys(PAKET_DATA).length, "Operator") + (TAMPILKAN.ewallet ? stat(Object.keys(E_WALLET).length, "E-Wallet") : "") + stat(Object.keys(GAME).length, "Game");
 $("burger").addEventListener("click", () => { const o = $("nav").classList.toggle("open"); $("burger").setAttribute("aria-expanded", o) });
 $("menu").addEventListener("click", e => { if (e.target.closest("a")) { $("nav").classList.remove("open"); $("burger").setAttribute("aria-expanded", false) } });
