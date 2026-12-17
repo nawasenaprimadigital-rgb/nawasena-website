@@ -18,8 +18,10 @@ const esc=s=>String(s).replace(/'/g,"\\'");
 function cards(produk,list){return list.map(([nama,harga])=>`<article class="price-card"><b>${nama}</b><strong>${harga}</strong><button type="button" onclick="orderNow('${esc(produk)}','${esc(nama)}','${esc(harga)}')">ORDER</button></article>`).join("")}
 function makeTabs(tabsId,pricesId,data,prefix){const names=Object.keys(data);$(tabsId).innerHTML=names.map((n,i)=>`<button type="button" class="${i?"":"active"}" data-n="${n}">${n}</button>`).join("");const show=n=>{const d=data[n];$(pricesId).innerHTML=Array.isArray(d)?`<div class="prices">${cards(prefix+n,d)}</div>`:Object.entries(d).map(([g,l])=>`<h3 class="group-title">${g}</h3><div class="prices">${cards(prefix+n,l)}</div>`).join("");[...$(tabsId).children].forEach(b=>b.classList.toggle("active",b.dataset.n===n))};$(tabsId).addEventListener("click",e=>{if(e.target.dataset.n)show(e.target.dataset.n)});show(names[0])}
 document.querySelectorAll("[data-grup]").forEach(el=>{if(!TAMPILKAN[el.dataset.grup])el.remove()});
-$("pricesFF").innerHTML=cards("Free Fire",GAME["Free Fire"]);
-$("pricesML").innerHTML=cards("Mobile Legends",GAME["Mobile Legends"]);
+/* Kartu game: tampil "5 💎" seperti desain awal */
+function gameCards(g){return GAME[g].map(([nama,harga])=>{const j=nama.replace(" Diamond","").replace(/\./g,"");return`<article class="price-card"><b>${Number(j).toLocaleString("en-US")} 💎</b><strong>${harga}</strong><button type="button" onclick="orderNow('${g}','${j} Diamond','${harga}')">ORDER</button></article>`}).join("")}
+$("pricesFF").innerHTML=gameCards("Free Fire");
+$("pricesML").innerHTML=gameCards("Mobile Legends");
 makeTabs("tabsData","pricesData",PAKET_DATA,"Paket Data ");
 if(TAMPILKAN.ewallet)makeTabs("tabsWallet","pricesWallet",E_WALLET,"Top Up ");
 if(TAMPILKAN.pln)$("pricesPln").innerHTML=cards("Token PLN",TOKEN_PLN);
