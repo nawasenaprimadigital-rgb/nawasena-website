@@ -65,3 +65,20 @@ body.kunci{overflow:hidden}@keyframes muncul{from{transform:translateY(16px);opa
 a.float{cursor:pointer}a.float:hover{color:#6d28d9;border-color:#c4b5fd}
 @media(max-width:900px){.kategori{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.kategori{gap:10px}.kat span{flex-direction:column;align-items:flex-start;gap:0;padding:8px 10px}.kat b{font-size:13px}.panel{padding:14px;border-radius:18px}.paket{grid-template-columns:1fr 1fr}.pk{padding:11px}.pk b{font-size:15px}.pk i{display:none}.sheet{align-items:flex-end}.sheet-box{border-radius:22px 22px 0 0;padding:20px 18px 24px;max-height:90vh}.wa-float{width:52px;height:52px;right:14px;bottom:14px}}
+/* ===== LATAR SERAGAM DENGAN HERO ===== */
+.katalog,.payment{position:relative;overflow:hidden;background:radial-gradient(#6d28d91f 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(135deg,#faf5ff 0%,#eef2ff 45%,#ecfeff 100%)}
+.payment{background:radial-gradient(#6d28d91f 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(135deg,#ecfeff 0%,#eef2ff 55%,#faf5ff 100%)}
+.katalog::before,.katalog::after,.payment::before{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.katalog::before{width:420px;height:420px;background:#c4b5fd;opacity:.45;top:-140px;left:-120px}
+.katalog::after{width:380px;height:380px;background:#93c5fd;opacity:.4;bottom:-120px;right:-100px}
+.payment::before{width:360px;height:360px;background:#f9a8d4;opacity:.3;top:-120px;right:10%}
+.katalog>*,.payment>*{position:relative}
+.panel{background:#ffffffe6;backdrop-filter:blur(8px);box-shadow:0 20px 50px #4c1d9514}
+.bank{background:#ffffffd9;backdrop-filter:blur(6px);box-shadow:0 12px 30px #4c1d9512}
+.hero{border-bottom:0}
+body{background:radial-gradient(#6d28d91c 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(170deg,#faf5ff 0%,#eef2ff 30%,#ecfeff 55%,#f5f3ff 80%,#eef2ff 100%)}
+.hero,.katalog,.payment{background:transparent}
+html,body{overflow-x:clip}
+.hero,.katalog,.payment{overflow:visible}
+.hero-bg{z-index:0}.katalog::before,.katalog::after,.payment::before{z-index:0}
+footer{position:relative;z-index:1}
