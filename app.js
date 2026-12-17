@@ -28,7 +28,7 @@ const IKON_DIAMOND = '<svg class="dm" viewBox="0 0 24 24" aria-label="Diamond" r
 /* ---------- Data kategori ---------- */
 const KATEGORI = [
   { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", atas: "Top Up", judul: "Top Up Games", warna: ["#500724", "#db2777"], data: GAME, produk: s => s, target: "game" },
-  { id: "data", nama: "Paket Data", ikon: "📶", banner: "paket-data-banner.svg", atas: "Internet", judul: "Paket Data", warna: ["#042f2e", "#0d9488"], data: PAKET_DATA, produk: s => "Paket Data " + s, target: "hp" },
+  { id: "data", nama: "Paket Data", ikon: "📶", banner: "paket-data-banner.svg", atas: "Internet", judul: "Paket Internet Data", warna: ["#042f2e", "#0d9488"], data: PAKET_DATA, produk: s => "Paket Data " + s, target: "hp" },
   { id: "ewallet", nama: "E-Wallet", ikon: "💳", banner: "e-wallet-banner.svg", atas: "Top Up", judul: "E-Wallet", warna: ["#1e1b4b", "#4f46e5"], data: E_WALLET, produk: s => "Top Up " + s, target: "wallet" },
   { id: "pln", nama: "Token PLN", ikon: "⚡", banner: "pln-banner.svg", atas: "Listrik", judul: "Token PLN", warna: ["#431407", "#ea580c"], data: { "Token PLN": TOKEN_PLN }, produk: () => "Token PLN", target: "pln" }
 ].filter(k => TAMPILKAN[k.id] !== false);
