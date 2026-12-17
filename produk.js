@@ -54,6 +54,15 @@ const GAME = {
   ]
 };
 
+/* Promo hari Minggu (waktu WIB). aktif: false untuk mematikan.
+   kategori: "game", "data", "ewallet", "pln" */
+const PROMO_MINGGU = {
+  aktif: true,
+  diskon: 2,            // persen
+  kategori: ["game", "data", "ewallet", "pln"],
+  bulatkan: 100         // harga promo dibulatkan ke atas ke ratusan rupiah
+};
+
 const PAKET_DATA = {
   "Telkomsel": {
     "Harian & Mingguan": [

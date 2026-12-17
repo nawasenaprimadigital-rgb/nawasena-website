@@ -10,6 +10,15 @@ const ambil = k => { try { return localStorage.getItem(k) || "" } catch (e) { re
 const norm = t => String(t).toLowerCase().replace(/[.\s]/g, "");
 const fmtNo = n => n.length > 12 ? n.replace(/(\d{4})(?=\d)/g, "$1 ") : n;
 
+/* ---------- Promo Minggu ---------- */
+const keAngka = h => parseInt(String(h).replace(/\D/g, ""), 10) || 0;
+const keRp = n => "Rp" + n.toLocaleString("id-ID");
+const hariMinggu = () => { try { return new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jakarta", weekday: "short" }).format(new Date()) === "Sun" } catch (e) { return new Date().getDay() === 0 } };
+const P = typeof PROMO_MINGGU === "object" ? PROMO_MINGGU : { aktif: false };
+const promoAktif = id => P.aktif && hariMinggu() && (P.kategori || []).includes(id);
+const adaPromo = (id, h) => promoAktif(id) && hargaPromo(h) !== h;
+const hargaPromo = h => { const b = P.bulatkan || 100; return keRp(Math.ceil(keAngka(h) * (100 - P.diskon) / 100 / b) * b) };
+
 /* ---------- Data kategori ---------- */
 const KATEGORI = [
   { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", data: GAME, produk: s => s, target: "game" },
@@ -56,7 +65,7 @@ function renderList() {
     const isi = l.filter(([nama, harga]) => !kata || norm(nama + harga).includes(norm(kata)));
     if (!isi.length) continue; n += isi.length;
     if (g) html += `<h4 class="grup">${g}</h4>`;
-    html += `<div class="paket">${isi.map(([nama, harga]) => `<button type="button" class="pk" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", " 💎") : nama}</span><b>${harga}</b><i>Pilih →</i></button>`).join("")}</div>`;
+    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = adaPromo(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", " 💎") : nama}</span>${promo ? `<b>${hargaPromo(harga)}<s>${harga}</s></b><em>-${P.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
   }
   $("list").innerHTML = html; $("kosong").hidden = n > 0;
 }
@@ -104,8 +113,10 @@ function cekDeteksi() {
   else { el.textContent = `⚠ Nomor ini terdeteksi ${op}, bukan ${sub}. Pastikan paket yang dipilih sudah benar.`; el.classList.add("warn") }
 }
 function bukaCheckout(nama, harga) {
-  pesanan = { produk: kat.produk(sub), nama, harga };
-  $("ckProduk").textContent = pesanan.produk; $("ckPaket").textContent = nama; $("ckHarga").textContent = harga;
+  const promo = adaPromo(kat.id, harga);
+  pesanan = { produk: kat.produk(sub), nama, harga: promo ? hargaPromo(harga) : harga, normal: promo ? harga : "" };
+  $("ckProduk").textContent = pesanan.produk; $("ckPaket").textContent = nama;
+  $("ckHarga").innerHTML = promo ? `${pesanan.harga}<s>${harga}</s><small>Promo Minggu -${P.diskon}%</small>` : harga;
   const [l, ph, h, im] = infoTarget();
   $("ckLabel").textContent = l; $("ckTarget").placeholder = ph; $("ckHint").textContent = h; $("ckTarget").inputMode = im;
   $("ckTarget").value = ambil("pd_t_" + kat.target + "_" + sub) || (kat.target === "hp" ? rapikanNomor($("cekNomor").value) : "");
@@ -132,7 +143,7 @@ Saya ingin melakukan order:
 
 🛒 Produk: ${pesanan.produk}
 📦 Paket: ${pesanan.nama}
-💰 Harga: ${pesanan.harga}
+💰 Harga: ${pesanan.harga}${pesanan.normal ? ` (Promo Minggu -${P.diskon}%, harga normal ${pesanan.normal})` : ""}
 🆔 ${$("ckLabel").textContent}: ${t}
 💳 Pembayaran: ${b ? `${b.id} (${b.no} A/N ${b.an})` : "Tanya CS dulu"}
 
@@ -157,4 +168,11 @@ function aktifMenu() {
 addEventListener("scroll", aktifMenu, { passive: true });
 function copyRek(no, b) { try { navigator.clipboard.writeText(no) } catch (e) {} $("copied").textContent = "✓ Nomor rekening " + b + " berhasil disalin"; setTimeout(() => $("copied").textContent = "", 2000) }
 
+function renderPromo() {
+  const el = $("promo"); if (!P.aktif) { el.hidden = true; return }
+  el.hidden = false;
+  el.className = "promo-bar" + (hariMinggu() ? " on" : "");
+  el.innerHTML = hariMinggu() ? `<b>Promo Minggu!</b> Diskon ${P.diskon}% semua produk, hanya hari ini sampai 23.59 WIB.` : `<b>Setiap hari Minggu</b> diskon ${P.diskon}% untuk semua produk.`;
+}
+renderPromo();
 pilihKategori(KATEGORI[0].id);
