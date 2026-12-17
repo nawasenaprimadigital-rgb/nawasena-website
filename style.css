@@ -137,3 +137,17 @@ body{color:#0f172a;background:radial-gradient(#0d256324 1.2px,transparent 1.2px)
 .hero,.katalog,.payment{position:relative;z-index:auto}footer{position:relative;z-index:1}
 .hero-bg,.katalog::before,.katalog::after,.payment::before{z-index:-1}
 .hero>*:not(.hero-bg),.katalog>*,.payment>*{position:relative;z-index:1}
+/* ===== LATAR NAVY TRANSPARAN ===== */
+body{background:radial-gradient(rgba(255,255,255,.28) 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(165deg,rgba(13,37,99,.30) 0%,rgba(13,37,99,.40) 35%,rgba(13,37,99,.34) 65%,rgba(13,37,99,.44) 100%),#ffffff}
+.b1{background:#818cf8;opacity:.35}.b2{background:#60a5fa;opacity:.3}.b3{background:#fcd34d;opacity:.22}
+.katalog::before{background:#818cf8;opacity:.28}.katalog::after{background:#fcd34d;opacity:.18}
+.payment::before{background:#60a5fa;opacity:.25}
+.hero p,.head p,.langkah,.stats{color:#1e293b}
+.hero h1 span{color:#5b21b6}
+.head span{color:#3b0764}
+.stats b{color:#0d2563}
+.langkah b{background:#fff}
+body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(165deg,rgba(30,58,138,.30) 0%,rgba(30,58,138,.40) 35%,rgba(13,37,99,.34) 65%,rgba(30,58,138,.44) 100%),#ffffff}
+.logo-card img{filter:drop-shadow(0 0 22px rgba(255,255,255,.75)) drop-shadow(0 0 6px rgba(255,255,255,.6))}
+.stats span{color:#1e293b}.stats span+span::before{background:#1e293b}
+.btn.light{background:rgba(255,255,255,.7);border-color:#475569}
