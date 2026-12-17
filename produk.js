@@ -233,7 +233,9 @@ const E_WALLET = {
 
 /* Harga token = nominal token + biaya admin Rp3.500 */
 const TOKEN_PLN = [
+  ["Token Rp10.000", "Rp13.500"],
   ["Token Rp20.000", "Rp23.500"],
+  ["Token Rp25.000", "Rp28.500"],
   ["Token Rp50.000", "Rp53.500"],
   ["Token Rp100.000", "Rp103.500"],
   ["Token Rp200.000", "Rp203.500"],
