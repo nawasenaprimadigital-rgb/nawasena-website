@@ -118,16 +118,19 @@ body,button,input,select,textarea{font-family:"Plus Jakarta Sans",system-ui,-app
 .pk em{font-style:normal;align-self:start;justify-self:end;background:#db2777;color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:3px 8px}
 #ckHarga small{display:block;font-size:11px;font-weight:700;color:#db2777;margin-top:2px}
 #ckHarga{text-align:right}
-/* ===== LATAR BERSIH & KONTRAS ===== */
-body{background:#F5F6FA;color:#0f172a}
+/* ===== LATAR GRADASI NAVY-EMAS + TEKS KONTRAS ===== */
+body{color:#0f172a;background:radial-gradient(#0d256324 1.2px,transparent 1.2px) 0 0/22px 22px,linear-gradient(165deg,#e3e9fb 0%,#eef2fd 30%,#f6f3ea 58%,#e8eefc 82%,#dfe7fb 100%)}
 .hero,.katalog,.payment{background:transparent}
-.hero{background:#FFFFFF;border-bottom:1px solid #E5E7EB}
-.hero-bg,.hero-logo::before,.katalog::before,.katalog::after,.payment::before{display:none}
-.payment{background:#FFFFFF;border-top:1px solid #E5E7EB}
-.panel{background:#FFFFFF;backdrop-filter:none;box-shadow:0 6px 24px #0f172a0d}
-.bank{background:#F8FAFC;backdrop-filter:none;box-shadow:none}
-.hero p,.head p,.langkah,.stats,.pk i,.grup,.kat small,.hint,.opsi small,.note{color:#475569}
-.stats b{color:#4c1d95}
+.b1{background:#a5b4fc;opacity:.55}.b2{background:#93c5fd;opacity:.5}.b3{background:#fcd34d;opacity:.35}
+.hero-logo::before{display:none}
+.katalog::before{background:#a5b4fc;opacity:.4}.katalog::after{background:#fcd34d;opacity:.3}
+.payment::before{background:#93c5fd;opacity:.35}
+.panel{background:#ffffffee;box-shadow:0 10px 30px #0d25631a}
+.bank{background:#ffffffe6;box-shadow:0 10px 26px #0d256314}
+.hero p,.head p,.langkah,.stats,.pk i,.grup,.kat small,.hint,.opsi small,.note{color:#334155}
+.stats b{color:#0d2563}
 .float,a.float{text-shadow:none;color:#0f172a}
 .logo-card img{filter:none}
-.promo-bar{background:#EDE9FE;color:#4c1d95}
+.promo-bar{background:#0d2563;color:#fff}
+.promo-bar b{color:#fcd34d}
+.btn.light{border-color:#64748b;color:#0f172a;background:#ffffff80}
