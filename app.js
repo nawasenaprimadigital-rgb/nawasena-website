@@ -27,10 +27,10 @@ const IKON_DIAMOND = '<svg class="dm" viewBox="0 0 24 24" aria-label="Diamond" r
 
 /* ---------- Data kategori ---------- */
 const KATEGORI = [
-  { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", data: GAME, produk: s => s, target: "game" },
-  { id: "data", nama: "Paket Data", ikon: "📶", banner: "paket-data-banner.svg", data: PAKET_DATA, produk: s => "Paket Data " + s, target: "hp" },
-  { id: "ewallet", nama: "E-Wallet", ikon: "💳", banner: "e-wallet-banner.svg", data: E_WALLET, produk: s => "Top Up " + s, target: "wallet" },
-  { id: "pln", nama: "Token PLN", ikon: "⚡", banner: "pln-banner.svg", data: { "Token PLN": TOKEN_PLN }, produk: () => "Token PLN", target: "pln" }
+  { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", atas: "Top Up", judul: "Game", warna: ["#500724", "#db2777"], data: GAME, produk: s => s, target: "game" },
+  { id: "data", nama: "Paket Data", ikon: "📶", banner: "paket-data-banner.svg", atas: "Internet", judul: "Paket Data", warna: ["#042f2e", "#0d9488"], data: PAKET_DATA, produk: s => "Paket Data " + s, target: "hp" },
+  { id: "ewallet", nama: "E-Wallet", ikon: "💳", banner: "e-wallet-banner.svg", atas: "Top Up", judul: "E-Wallet", warna: ["#1e1b4b", "#4f46e5"], data: E_WALLET, produk: s => "Top Up " + s, target: "wallet" },
+  { id: "pln", nama: "Token PLN", ikon: "⚡", banner: "pln-banner.svg", atas: "Listrik", judul: "Token PLN", warna: ["#431407", "#ea580c"], data: { "Token PLN": TOKEN_PLN }, produk: () => "Token PLN", target: "pln" }
 ].filter(k => TAMPILKAN[k.id] !== false);
 
 const hitung = o => Object.values(o).reduce((t, v) => t + (Array.isArray(v) ? v.length : hitung(v)), 0);
@@ -53,7 +53,7 @@ const cocokOperator = (op, sub) => op === sub || (op === "Telkomsel" && sub === 
 let kat = KATEGORI[0], sub = Object.keys(kat.data)[0], durasi = "", kata = "";
 
 function renderKategori() {
-  $("kategori").innerHTML = KATEGORI.map(k => `<button type="button" class="kat${k === kat ? " on" : ""}" data-k="${k.id}"><img src="${k.banner}?v=4" alt=""><span><b>${k.ikon} ${k.nama}</b><small>${hitung(k.data)} paket</small></span></button>`).join("");
+  $("kategori").innerHTML = KATEGORI.map(k => `<button type="button" class="kat k-${k.id}${k === kat ? " on" : ""}" data-k="${k.id}" style="--k1:${k.warna[0]};--k2:${k.warna[1]}"><img class="k3d" src="ikon3d-${k.id}.png?v=1" alt=""><span class="ktxt"><small>${k.atas}</small><b>${k.judul}</b><em>${hitung(k.data)} paket</em></span></button>`).join("");
 }
 function renderSub() {
   const subs = Object.keys(kat.data);
