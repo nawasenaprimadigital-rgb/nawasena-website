@@ -1,0 +1,160 @@
+/* Prima Digital — katalog produk, checkout, dan menu */
+const CS = "6281927359311";
+const BANK = [
+  { id: "BCA", nama: "Bank BCA", no: "8011178618", an: "EDI" },
+  { id: "BRI", nama: "Bank BRI", no: "324201000035561", an: "PT NAWASENA PRIMA DIGITAL" }
+];
+const $ = id => document.getElementById(id);
+const simpan = (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} };
+const ambil = k => { try { return localStorage.getItem(k) || "" } catch (e) { return "" } };
+const norm = t => String(t).toLowerCase().replace(/[.\s]/g, "");
+const fmtNo = n => n.length > 12 ? n.replace(/(\d{4})(?=\d)/g, "$1 ") : n;
+
+/* ---------- Data kategori ---------- */
+const KATEGORI = [
+  { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", data: GAME, produk: s => s, target: "game" },
+  { id: "data", nama: "Paket Data", ikon: "📶", banner: "paket-data-banner.svg", data: PAKET_DATA, produk: s => "Paket Data " + s, target: "hp" },
+  { id: "ewallet", nama: "E-Wallet", ikon: "💳", banner: "e-wallet-banner.svg", data: E_WALLET, produk: s => "Top Up " + s, target: "wallet" },
+  { id: "pln", nama: "Token PLN", ikon: "⚡", banner: "pln-banner.svg", data: { "Token PLN": TOKEN_PLN }, produk: () => "Token PLN", target: "pln" }
+].filter(k => TAMPILKAN[k.id] !== false);
+
+const hitung = o => Object.values(o).reduce((t, v) => t + (Array.isArray(v) ? v.length : hitung(v)), 0);
+const keGrup = d => Array.isArray(d) ? { "": d } : d;   // daftar paket → {grup: [paket]}
+
+/* ---------- Deteksi operator dari nomor HP ---------- */
+const PREFIX = {
+  "Telkomsel": ["0811", "0812", "0813", "0821", "0822", "0823", "0851", "0852", "0853"],
+  "Indosat": ["0814", "0815", "0816", "0855", "0856", "0857", "0858"],
+  "XL": ["0817", "0818", "0819", "0859", "0877", "0878"],
+  "Axis": ["0831", "0832", "0833", "0838"],
+  "Three (Tri)": ["0895", "0896", "0897", "0898", "0899"],
+  "Smartfren": ["0881", "0882", "0883", "0884", "0885", "0886", "0887", "0888", "0889"]
+};
+function rapikanNomor(v) { v = String(v).replace(/[^\d+]/g, ""); if (v.startsWith("+62")) v = "0" + v.slice(3); else if (v.startsWith("62")) v = "0" + v.slice(2); return v.replace(/\D/g, "") }
+function operatorDari(v) { const p = rapikanNomor(v).slice(0, 4); if (p.length < 4) return null; for (const [op, l] of Object.entries(PREFIX)) if (l.includes(p)) return op; return "?" }
+const cocokOperator = (op, sub) => op === sub || (op === "Telkomsel" && sub === "by.U");
+
+/* ---------- State ---------- */
+let kat = KATEGORI[0], sub = Object.keys(kat.data)[0], durasi = "", kata = "";
+
+function renderKategori() {
+  $("kategori").innerHTML = KATEGORI.map(k => `<button type="button" class="kat${k === kat ? " on" : ""}" data-k="${k.id}"><img src="${k.banner}?v=3" alt=""><span><b>${k.ikon} ${k.nama}</b><small>${hitung(k.data)} paket</small></span></button>`).join("");
+}
+function renderSub() {
+  const subs = Object.keys(kat.data);
+  $("subtabs").innerHTML = subs.length > 1 ? subs.map(s => `<button type="button" class="${s === sub ? "on" : ""}" data-s="${s}">${s}</button>`).join("") : "";
+  $("subtabs").hidden = subs.length < 2;
+  const grup = Object.keys(keGrup(kat.data[sub])).filter(Boolean);
+  $("durasi").innerHTML = grup.length > 1 ? ["", ...grup].map(g => `<button type="button" class="${g === durasi ? "on" : ""}" data-d="${g}">${g || "Semua"}</button>`).join("") : "";
+  $("durasi").hidden = grup.length < 2;
+  $("cekWrap").hidden = kat.id !== "data";
+}
+function renderList() {
+  const grup = keGrup(kat.data[sub]); let html = "", n = 0;
+  for (const [g, l] of Object.entries(grup)) {
+    if (durasi && g !== durasi) continue;
+    const isi = l.filter(([nama, harga]) => !kata || norm(nama + harga).includes(norm(kata)));
+    if (!isi.length) continue; n += isi.length;
+    if (g) html += `<h4 class="grup">${g}</h4>`;
+    html += `<div class="paket">${isi.map(([nama, harga]) => `<button type="button" class="pk" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", " 💎") : nama}</span><b>${harga}</b><i>Pilih →</i></button>`).join("")}</div>`;
+  }
+  $("list").innerHTML = html; $("kosong").hidden = n > 0;
+}
+function pilihKategori(id, scroll) {
+  const k = KATEGORI.find(x => x.id === id); if (!k) return;
+  if (k !== kat) { kat = k; sub = Object.keys(k.data)[0]; durasi = ""; }
+  renderKategori(); renderSub(); renderList(); aktifMenu();
+  if (scroll) $("produk").scrollIntoView({ behavior: "smooth" });
+}
+function pilihSub(s) { sub = s; durasi = ""; renderSub(); renderList() }
+
+$("kategori").addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b) pilihKategori(b.dataset.k) });
+$("subtabs").addEventListener("click", e => { const b = e.target.closest("[data-s]"); if (b) pilihSub(b.dataset.s) });
+$("durasi").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (b) { durasi = b.dataset.d; renderSub(); renderList() } });
+$("cari").addEventListener("input", e => { kata = e.target.value; renderList() });
+$("cekNomor").addEventListener("input", e => {
+  const op = operatorDari(e.target.value), info = $("cekInfo");
+  if (!op) { info.textContent = ""; return }
+  if (op === "?") { info.innerHTML = "Operator belum dikenali. Pilih operator secara manual."; return }
+  info.innerHTML = `✓ Nomor <b>${op}</b>${op === "Telkomsel" ? " (atau by.U)" : ""} — menampilkan paket ${op}.`;
+  if (PAKET_DATA[op] && sub !== op && !(op === "Telkomsel" && sub === "by.U")) pilihSub(op);
+});
+$("list").addEventListener("click", e => { const b = e.target.closest(".pk"); if (b) bukaCheckout(b.dataset.n, b.dataset.h) });
+
+/* ---------- Checkout ---------- */
+let pesanan = null, bank = ambil("pd_bank") || "BCA";
+function infoTarget() {
+  const w = sub;
+  switch (kat.target) {
+    case "hp": return ["Nomor HP Tujuan", "Contoh: 081234567890", `Nomor ${w} yang akan diisi paket data.`, "tel"];
+    case "wallet": return [`Nomor HP Terdaftar di ${w}`, "Contoh: 081234567890", `Nomor HP akun ${w} kamu.`, "tel"];
+    case "pln": return ["Nomor Meter / ID Pelanggan PLN", "Contoh: 12345678901", "11–12 digit, tertera di meteran listrik atau struk token sebelumnya.", "numeric"];
+    default: return [w === "Mobile Legends" ? "ID Game (Server)" : "ID Game", w === "Mobile Legends" ? "Contoh: 12345678 (1234)" : "Contoh: 123456789", "Cek ID di profil akun game kamu.", "text"];
+  }
+}
+function renderBayar() {
+  $("bayar").innerHTML = BANK.map(b => `<label class="opsi${b.id === bank ? " on" : ""}"><input type="radio" name="bank" value="${b.id}"${b.id === bank ? " checked" : ""}><span><b>${b.nama}</b><em>${fmtNo(b.no)}</em><small>A/N ${b.an}</small></span><button type="button" class="salin" data-no="${b.no}">Salin</button></label>`).join("")
+    + `<label class="opsi${bank === "CS" ? " on" : ""}"><input type="radio" name="bank" value="CS"${bank === "CS" ? " checked" : ""}><span><b>Tanya CS dulu</b><small>Konfirmasi pembayaran lewat chat</small></span></label>`;
+}
+function cekDeteksi() {
+  const el = $("ckDeteksi"); el.textContent = ""; el.className = "deteksi";
+  if (kat.target !== "hp") return;
+  const op = operatorDari($("ckTarget").value); if (!op || op === "?") return;
+  if (cocokOperator(op, sub)) { el.textContent = `✓ Nomor ${op} — cocok`; el.classList.add("ok") }
+  else { el.textContent = `⚠ Nomor ini terdeteksi ${op}, bukan ${sub}. Pastikan paket yang dipilih sudah benar.`; el.classList.add("warn") }
+}
+function bukaCheckout(nama, harga) {
+  pesanan = { produk: kat.produk(sub), nama, harga };
+  $("ckProduk").textContent = pesanan.produk; $("ckPaket").textContent = nama; $("ckHarga").textContent = harga;
+  const [l, ph, h, im] = infoTarget();
+  $("ckLabel").textContent = l; $("ckTarget").placeholder = ph; $("ckHint").textContent = h; $("ckTarget").inputMode = im;
+  $("ckTarget").value = ambil("pd_t_" + kat.target + "_" + sub) || (kat.target === "hp" ? rapikanNomor($("cekNomor").value) : "");
+  renderBayar(); cekDeteksi();
+  $("sheet").hidden = false; document.body.classList.add("kunci");
+  setTimeout(() => $("ckTarget").focus(), 50);
+}
+function tutupCheckout() { $("sheet").hidden = true; document.body.classList.remove("kunci") }
+$("sheet").addEventListener("click", e => {
+  if (e.target.closest("[data-tutup]")) return tutupCheckout();
+  const s = e.target.closest(".salin");
+  if (s) { e.preventDefault(); try { navigator.clipboard.writeText(s.dataset.no) } catch (x) {} s.textContent = "Tersalin ✓"; setTimeout(() => s.textContent = "Salin", 1500) }
+});
+$("bayar").addEventListener("change", e => { bank = e.target.value; simpan("pd_bank", bank); renderBayar() });
+$("ckTarget").addEventListener("input", cekDeteksi);
+addEventListener("keydown", e => { if (e.key === "Escape" && !$("sheet").hidden) tutupCheckout() });
+$("ckForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const t = $("ckTarget").value.trim(); simpan("pd_t_" + kat.target + "_" + sub, t);
+  const b = BANK.find(x => x.id === bank);
+  const text = `Halo Prima Digital 👋
+
+Saya ingin melakukan order:
+
+🛒 Produk: ${pesanan.produk}
+📦 Paket: ${pesanan.nama}
+💰 Harga: ${pesanan.harga}
+🆔 ${$("ckLabel").textContent}: ${t}
+💳 Pembayaran: ${b ? `${b.id} (${b.no} A/N ${b.an})` : "Tanya CS dulu"}
+
+Mohon dibantu proses. Terima kasih.`;
+  window.open("https://wa.me/" + CS + "?text=" + encodeURIComponent(text), "_blank");
+});
+
+/* ---------- Menu, hero, rekening ---------- */
+document.querySelectorAll("[data-grup]").forEach(el => { if (TAMPILKAN[el.dataset.grup] === false) el.remove() });
+document.querySelectorAll("[data-cat]").forEach(a => a.addEventListener("click", () => pilihKategori(a.dataset.cat)));
+const stat = (n, l) => `<div><b>${n}</b><span>${l}</span></div>`;
+$("stats").innerHTML = stat(hitung(PAKET_DATA) + "+", "Paket Data") + stat(Object.keys(PAKET_DATA).length, "Operator") + (TAMPILKAN.ewallet ? stat(Object.keys(E_WALLET).length, "E-Wallet") : "") + stat(Object.keys(GAME).length, "Game");
+$("burger").addEventListener("click", () => { const o = $("nav").classList.toggle("open"); $("burger").setAttribute("aria-expanded", o) });
+$("menu").addEventListener("click", e => { if (e.target.closest("a")) { $("nav").classList.remove("open"); $("burger").setAttribute("aria-expanded", false) } });
+const menuLinks = [...document.querySelectorAll("#menu a")];
+function aktifMenu() {
+  const y = id => { const el = $(id); return el ? el.getBoundingClientRect().top : 1e9 };
+  const diPay = y("pembayaran") < 140, diProduk = y("produk") < 140 && !diPay;
+  menuLinks.forEach(a => a.classList.toggle("active", diPay ? a.getAttribute("href") === "#pembayaran" : diProduk && a.dataset.cat === kat.id));
+  $("nav").classList.toggle("scrolled", scrollY > 10);
+}
+addEventListener("scroll", aktifMenu, { passive: true });
+function copyRek(no, b) { try { navigator.clipboard.writeText(no) } catch (e) {} $("copied").textContent = "✓ Nomor rekening " + b + " berhasil disalin"; setTimeout(() => $("copied").textContent = "", 2000) }
+
+pilihKategori(KATEGORI[0].id);
