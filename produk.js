@@ -172,7 +172,7 @@ const PAKET_DATA = {
       ["Happy 6GB 3 Hari", "Rp14.500"],
       ["Happy 8GB 3 Hari", "Rp18.000"],
       ["Happy 11GB 3 Hari", "Rp19.000"],
-      ["Happy 10GB 5 Hari", "Rp28.000"],
+      ["Happy 10GB 5 Hari", "Rp23.000"],
       ["Happy 11GB 5 Hari", "Rp24.000"],
       ["Happy 6GB 7 Hari", "Rp21.000"],
       ["Happy 12GB 5 Hari", "Rp24.500"],
