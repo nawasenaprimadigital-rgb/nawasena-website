@@ -130,7 +130,7 @@ const PAKET_DATA = {
       ["FlexMax 15GB 28 Hari", "Rp49.000"],
       ["FlexMax 26GB 28 Hari", "Rp69.000"],
       ["FlexMax 28GB 28 Hari", "Rp70.000"],
-      ["FlexMax 36GB 28 Hari", "Rp91.000"],
+      ["FlexMax 36GB 28 Hari", "Rp75.000"],
       ["FlexMax 40GB 28 Hari", "Rp79.000"],
       ["FlexMax 46GB 28 Hari", "Rp85.000"],
       ["FlexMax 50GB 28 Hari", "Rp88.000"],
