@@ -224,15 +224,15 @@ const PAKET_DATA = {
       ["Unlimited Nonstop 3GB 14 Hari", "Rp22.000"],
       ["Unlimited Nonstop 4GB 14 Hari", "Rp22.500"],
       ["Unlimited Nonstop 5GB 14 Hari", "Rp23.000"],
-      ["Unlimited Nonstop 6GB 28 Hari", "Rp34.000"],
-      ["Unlimited Nonstop 7GB 28 Hari", "Rp34.500"],
-      ["Unlimited Nonstop 10GB 28 Hari", "Rp37.500"],
-      ["Unlimited Nonstop 15GB 28 Hari", "Rp47.500"],
-      ["Unlimited Nonstop 16GB 28 Hari", "Rp50.000"],
-      ["Unlimited Nonstop 20GB 28 Hari", "Rp56.000"],
-      ["Unlimited Nonstop 24GB 28 Hari", "Rp58.000"],
-      ["Unlimited Nonstop 40GB 28 Hari", "Rp75.000"],
-      ["Unlimited Nonstop 100GB 28 Hari", "Rp102.500"]
+      ["Unlimited Nonstop 6GB 28 Hari", "Rp35.000"],
+      ["Unlimited Nonstop 7GB 28 Hari", "Rp36.000"],
+      ["Unlimited Nonstop 10GB 28 Hari", "Rp42.000"],
+      ["Unlimited Nonstop 15GB 28 Hari", "Rp49.000"],
+      ["Unlimited Nonstop 16GB 28 Hari", "Rp52.000"],
+      ["Unlimited Nonstop 20GB 28 Hari", "Rp58.000"],
+      ["Unlimited Nonstop 24GB 28 Hari", "Rp62.000"],
+      ["Unlimited Nonstop 40GB 28 Hari", "Rp85.000"],
+      ["Unlimited Nonstop 100GB 28 Hari", "Rp123.000"]
     ]
   }
 };
