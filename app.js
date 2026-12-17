@@ -23,6 +23,8 @@ const promoPaket = (id, h) => { const p = promoUntuk(id); return p && hargaPromo
 const NAMA_KAT = { game: "Top Up Game", data: "Paket Data", ewallet: "E-Wallet", pln: "Token PLN" };
 const gabungHari = h => h.length > 1 ? h.slice(0, -1).join(", ") + " & " + h[h.length - 1] : h[0];
 
+const IKON_DIAMOND = '<svg class="dm" viewBox="0 0 24 24" aria-label="Diamond" role="img"><path d="M6 3h12l4 6-10 12L2 9z" fill="#1d4ed8"/><path d="M2 9h20L12 21z" fill="#1e3a8a"/><path d="M6 3l3 6h6l3-6z" fill="#3b82f6"/><path d="M9 9l3 12 3-12z" fill="#2563eb"/><path d="M6 3L2 9h7z" fill="#60a5fa"/><path d="M8 4.2l1.6 3.3" stroke="#dbeafe" stroke-width="1.3" stroke-linecap="round"/></svg>';
+
 /* ---------- Data kategori ---------- */
 const KATEGORI = [
   { id: "game", nama: "Top Up Game", ikon: "🎮", banner: "game-banner.svg", data: GAME, produk: s => s, target: "game" },
@@ -69,7 +71,7 @@ function renderList() {
     const isi = l.filter(([nama, harga]) => !kata || norm(nama + harga).includes(norm(kata)));
     if (!isi.length) continue; n += isi.length;
     if (g) html += `<h4 class="grup">${g}</h4>`;
-    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", " 💎") : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
+    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", "") + IKON_DIAMOND : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
   }
   $("list").innerHTML = html; $("kosong").hidden = n > 0;
 }
