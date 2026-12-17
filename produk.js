@@ -54,14 +54,15 @@ const GAME = {
   ]
 };
 
-/* Promo hari Minggu (waktu WIB). aktif: false untuk mematikan.
-   kategori: "game", "data", "ewallet", "pln" */
-const PROMO_MINGGU = {
-  aktif: true,
-  diskon: 2,            // persen
-  kategori: ["game", "data", "ewallet", "pln"],
-  bulatkan: 100         // harga promo dibulatkan ke atas ke ratusan rupiah
-};
+/* Promo harian otomatis (mengikuti hari & jam WIB).
+   hari: Minggu, Senin, Selasa, Rabu, Kamis, Jumat, Sabtu
+   kategori: "game", "data", "ewallet", "pln"
+   Hapus satu baris promo untuk mematikannya. */
+const PROMO = [
+  { nama: "Promo Weekend", hari: ["Sabtu", "Minggu"], kategori: ["game"], diskon: 2 },
+  { nama: "Promo Senin",   hari: ["Senin"],           kategori: ["data"], diskon: 2 }
+];
+const PROMO_BULATKAN = 100;   // harga promo dibulatkan ke atas ke ratusan rupiah
 
 const PAKET_DATA = {
   "Telkomsel": {
