@@ -261,3 +261,11 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .subtabs button:not(.on),.durasi button:not(.on){background:rgba(255,255,255,.25);border-color:rgba(255,255,255,.6)}
 .cari,.cek{background:rgba(255,255,255,.25) !important;border-color:rgba(255,255,255,.6) !important}
 .cari input,.cek input{background:transparent}
+/* Kaca transparan: header & footer */
+.nav{background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.12)) !important;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.5) !important;box-shadow:inset 0 -1px 0 rgba(255,255,255,.25)}
+.nav nav{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.55)}
+.nav nav a:hover{background:rgba(255,255,255,.5)}
+.nav-wa{background:rgba(220,252,231,.55);border:1px solid rgba(255,255,255,.55)}
+footer{background:linear-gradient(0deg,rgba(255,255,255,.3),rgba(255,255,255,.12)) !important;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-top:1px solid rgba(255,255,255,.5) !important;position:relative;z-index:1}
+@media(max-width:1100px){.nav nav{background:#f8fafc !important;backdrop-filter:none;-webkit-backdrop-filter:none}}
+footer p{color:#334155 !important}
