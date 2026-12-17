@@ -13,6 +13,47 @@ const TAMPILKAN = {
   pln: true
 };
 
+/* Top up game */
+const GAME = {
+  "Free Fire": [
+    ["5 Diamond", "Rp1.000"],
+    ["12 Diamond", "Rp2.500"],
+    ["50 Diamond", "Rp7.500"],
+    ["70 Diamond", "Rp9.500"],
+    ["140 Diamond", "Rp18.500"],
+    ["210 Diamond", "Rp28.000"],
+    ["355 Diamond", "Rp47.000"],
+    ["500 Diamond", "Rp64.500"],
+    ["720 Diamond", "Rp89.000"],
+    ["1.450 Diamond", "Rp173.000"]
+  ],
+  "Mobile Legends": [
+    ["5 Diamond", "Rp1.750"],
+    ["11 Diamond", "Rp4.000"],
+    ["22 Diamond", "Rp8.300"],
+    ["28 Diamond", "Rp9.300"],
+    ["44 Diamond", "Rp13.500"],
+    ["56 Diamond", "Rp17.000"],
+    ["70 Diamond", "Rp21.000"],
+    ["100 Diamond", "Rp24.160"],
+    ["112 Diamond", "Rp31.300"],
+    ["170 Diamond", "Rp51.500"],
+    ["200 Diamond", "Rp61.500"],
+    ["222 Diamond", "Rp67.500"],
+    ["250 Diamond", "Rp72.500"],
+    ["284 Diamond", "Rp83.500"],
+    ["300 Diamond", "Rp88.000"],
+    ["350 Diamond", "Rp100.500"],
+    ["355 Diamond", "Rp103.500"],
+    ["408 Diamond", "Rp120.500"],
+    ["500 Diamond", "Rp147.000"],
+    ["568 Diamond", "Rp163.500"],
+    ["875 Diamond", "Rp252.000"],
+    ["966 Diamond", "Rp277.000"],
+    ["1.000 Diamond", "Rp290.000"]
+  ]
+};
+
 const PAKET_DATA = {
   "Telkomsel": {
     "Harian & Mingguan": [
