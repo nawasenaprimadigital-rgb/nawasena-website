@@ -71,7 +71,7 @@ function renderList() {
     const isi = l.filter(([nama, harga]) => !kata || norm(nama + harga).includes(norm(kata)));
     if (!isi.length) continue; n += isi.length;
     if (g) html += `<h4 class="grup">${g}</h4>`;
-    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" ? nama.replace(" Diamond", "") + IKON_DIAMOND : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
+    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" && nama.endsWith(" Diamond") ? nama.replace(" Diamond", "") + IKON_DIAMOND : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
   }
   $("list").innerHTML = html; $("kosong").hidden = n > 0;
 }
