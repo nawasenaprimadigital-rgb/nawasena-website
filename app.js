@@ -23,7 +23,7 @@ const promoPaket = (id, h) => { const p = promoUntuk(id); return p && hargaPromo
 const NAMA_KAT = { game: "Top Up Game", data: "Paket Data", ewallet: "E-Wallet", pln: "Token PLN" };
 const gabungHari = h => h.length > 1 ? h.slice(0, -1).join(", ") + " & " + h[h.length - 1] : h[0];
 
-const IKON_UC = '<svg class="dm" style="width:1.35em;height:1.35em" viewBox="0 0 24 24" aria-label="UC" role="img"><circle cx="12" cy="12" r="10.5" fill="#b7791f"/><circle cx="12" cy="12" r="9" fill="#f6c343"/><circle cx="12" cy="12" r="7" fill="none" stroke="#d69e2e" stroke-width="1.2"/><path d="M5.5 8.5a7.5 7.5 0 0 1 6-4" stroke="#fff6d5" stroke-width="1.4" stroke-linecap="round" fill="none"/><text x="12" y="15.3" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="8.5" fill="#7b4a06">UC</text></svg>';
+const IKON_UC = '<img class="dm uc" src="ikon-uc.png?v=1" alt="UC" style="width:1.6em;height:auto;vertical-align:-0.35em;margin-left:3px">';
 const IKON_DIAMOND = '<svg class="dm" viewBox="0 0 24 24" aria-label="Diamond" role="img"><path d="M6 3h12l4 6-10 12L2 9z" fill="#1d4ed8"/><path d="M2 9h20L12 21z" fill="#1e3a8a"/><path d="M6 3l3 6h6l3-6z" fill="#3b82f6"/><path d="M9 9l3 12 3-12z" fill="#2563eb"/><path d="M6 3L2 9h7z" fill="#60a5fa"/><path d="M8 4.2l1.6 3.3" stroke="#dbeafe" stroke-width="1.3" stroke-linecap="round"/></svg>';
 
 /* ---------- Data kategori ---------- */
