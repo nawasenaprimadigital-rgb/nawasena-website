@@ -18,7 +18,7 @@ const hariIni = () => { try { return NAMA_HARI[new Intl.DateTimeFormat("en-US", 
 const DAFTAR_PROMO = typeof PROMO !== "undefined" && Array.isArray(PROMO) ? PROMO : [];
 const BULAT = typeof PROMO_BULATKAN === "number" ? PROMO_BULATKAN : 100;
 const promoUntuk = id => DAFTAR_PROMO.find(p => p.hari.includes(hariIni()) && p.kategori.includes(id));
-const hargaPromo = (h, p) => keRp(Math.ceil(keAngka(h) * (100 - p.diskon) / 100 / BULAT) * BULAT);
+const hargaPromo = (h, p) => { const a = keAngka(h), x = a * (100 - p.diskon) / 100, step = a >= 10000 ? BULAT : 10; return keRp(Math.min(Math.floor(x / step) * step, a - 10)) };
 const promoPaket = (id, h) => { const p = promoUntuk(id); return p && hargaPromo(h, p) !== h ? p : null };
 const NAMA_KAT = { game: "Top Up Game", data: "Paket Data", ewallet: "E-Wallet", pln: "Token PLN" };
 const gabungHari = h => h.length > 1 ? h.slice(0, -1).join(", ") + " & " + h[h.length - 1] : h[0];

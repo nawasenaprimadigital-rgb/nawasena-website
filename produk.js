@@ -103,7 +103,7 @@ const PROMO = [
   { nama: "Promo Weekend", hari: ["Sabtu", "Minggu"], kategori: ["game"], diskon: 2 },
   { nama: "Promo Senin",   hari: ["Senin"],           kategori: ["data"], diskon: 2 }
 ];
-const PROMO_BULATKAN = 100;   // harga promo dibulatkan ke atas ke ratusan rupiah
+const PROMO_BULATKAN = 100;   // harga promo dibulatkan ke bawah ke ratusan rupiah (di bawah Rp10.000: ke puluhan)
 
 const PAKET_DATA = {
   "Telkomsel": {
