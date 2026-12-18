@@ -209,11 +209,11 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 @media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,#1f2b48 12%,rgba(31,43,72,.6) 30%,rgba(31,43,72,0) 50%),url("kat-game-bg.png?v=2") 100% 45%/auto 88% no-repeat,#1f2b48 !important}}
 
 /* ===== KARTU GAME: ungu glitch ===== */
-.kat.k-game,.kat.k-game.on{background:linear-gradient(90deg,rgba(59,7,100,.75) 0%,rgba(76,29,149,.25) 40%,rgba(76,29,149,0) 60%),url("kat-game-kolase.png?v=1") right -4px top 4px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(90deg,rgba(59,7,100,.75) 0%,rgba(76,29,149,.25) 40%,rgba(76,29,149,0) 60%),url("kat-game-kolase.png?v=9") right -4px top 4px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat.k-game{border-color:rgba(255,255,255,.25)}
 .kat.k-game .ktxt b{text-shadow:0 2px 10px rgba(40,0,80,.6)}
 .kat.k-game .ktxt em{color:rgba(255,255,255,.85)}
-@media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 14px/auto 72% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}}
+@media(max-width:600px){.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=9") right -4px top 14px/auto 72% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}}
 
 /* ===== KARTU PAKET DATA: wifi kaca + latar warna-warni ===== */
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.5) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 6px/auto 82% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
@@ -228,7 +228,7 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat .k3d{top:10px;height:86px;max-width:58%}
 .kat.k-ewallet .k3d{height:76px}
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 62% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
-.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=9") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat .ktxt b{max-width:100%}
 }
 
@@ -239,7 +239,7 @@ body{background:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.2px) 0 
 .kat .ktxt{z-index:2}
 .kat .ktxt b{white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.45)}
 .kat .ktxt em{text-shadow:0 1px 6px rgba(0,0,0,.4)}
-.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=1") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
+.kat.k-game,.kat.k-game.on{background:linear-gradient(0deg,rgba(59,7,100,.85) 8%,rgba(76,29,149,.3) 30%,rgba(76,29,149,0) 48%),url("kat-game-kolase.png?v=9") right -4px top 12px/auto 80% no-repeat,url("kat-game-glitch.jpg?v=2") center/cover no-repeat,#0d9488 !important}
 .kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 64% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}
 @media(max-width:600px){.kat{height:128px}.kat .k3d{top:10px;height:86px;max-width:58%}.kat.k-ewallet .k3d{height:76px}.kat.k-data,.kat.k-data.on{background:linear-gradient(0deg,rgba(45,10,70,.55) 0%,rgba(45,10,70,0) 50%),url("ikon-wifi-kaca.png?v=1") right 6px top 12px/auto 62% no-repeat,url("kat-data-bg.jpg?v=1") center/cover no-repeat,#9333ea !important}}
 /* ===== KARTU E-WALLET: dompet + keranjang kaca, latar biru-ungu-hijau-oranye ===== */
@@ -300,3 +300,4 @@ footer p{color:#334155 !important}
 .tatacara ol{margin:12px 0 2px;padding-left:22px;color:#334155;font-size:14px;line-height:1.6}
 .tatacara li{margin:5px 0}
 .tatacara a{color:#4f46e5;font-weight:600;overflow-wrap:anywhere}
+.pk small.bonus{display:block;font-size:11px;font-weight:700;color:#16a34a;margin-top:2px}

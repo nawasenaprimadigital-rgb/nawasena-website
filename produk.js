@@ -66,6 +66,16 @@ const GAME = {
     ["Voucher Rp100.000", "Rp89.182"],
     ["Voucher Rp300.000", "Rp265.546"],
     ["Voucher Rp500.000", "Rp442.909"]
+  ],
+  "Honor of Kings": [
+    ["240 Tokens", "Rp47.247"],
+    ["400 Tokens", "Rp78.778"],
+    ["560 Tokens", "Rp100.310"],
+    ["800 Tokens (Bonus s/d 30)", "Rp147.285"],
+    ["1.200 Tokens (Bonus s/d 45)", "Rp228.491"],
+    ["2.400 Tokens (Bonus s/d 108)", "Rp466.569"],
+    ["4.000 Tokens (Bonus s/d 180)", "Rp777.881"],
+    ["8.000 Tokens (Bonus s/d 360)", "Rp1.508.149"]
   ]
 };
 
