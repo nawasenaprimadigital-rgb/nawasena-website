@@ -24,6 +24,7 @@ const NAMA_KAT = { game: "Top Up Game", data: "Paket Data", ewallet: "E-Wallet",
 const gabungHari = h => h.length > 1 ? h.slice(0, -1).join(", ") + " & " + h[h.length - 1] : h[0];
 
 const IKON_UC = '<img class="dm uc" src="ikon-uc.png?v=1" alt="UC" style="width:1.6em;height:auto;vertical-align:-0.35em;margin-left:3px">';
+const IKON_ROBUX = '<img class="dm rbx" src="ikon-robux.png?v=1" alt="Robux" style="width:1.15em;height:auto;vertical-align:-0.2em;margin-left:4px">';
 const IKON_DIAMOND = '<svg class="dm" viewBox="0 0 24 24" aria-label="Diamond" role="img"><path d="M6 3h12l4 6-10 12L2 9z" fill="#1d4ed8"/><path d="M2 9h20L12 21z" fill="#1e3a8a"/><path d="M6 3l3 6h6l3-6z" fill="#3b82f6"/><path d="M9 9l3 12 3-12z" fill="#2563eb"/><path d="M6 3L2 9h7z" fill="#60a5fa"/><path d="M8 4.2l1.6 3.3" stroke="#dbeafe" stroke-width="1.3" stroke-linecap="round"/></svg>';
 
 /* ---------- Data kategori ---------- */
@@ -72,7 +73,7 @@ function renderList() {
     const isi = l.filter(([nama, harga]) => !kata || norm(nama + harga).includes(norm(kata)));
     if (!isi.length) continue; n += isi.length;
     if (g) html += `<h4 class="grup">${g}</h4>`;
-    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" && nama.endsWith(" Diamond") ? nama.replace(" Diamond", "") + IKON_DIAMOND : kat.id === "game" && nama.endsWith(" UC") ? nama + IKON_UC : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
+    html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" && nama.endsWith(" Diamond") ? nama.replace(" Diamond", "") + IKON_DIAMOND : kat.id === "game" && nama.endsWith(" UC") ? nama + IKON_UC : kat.id === "game" && nama.startsWith("Voucher") ? nama.replace("Voucher Rp", "IDR ") + IKON_ROBUX : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
   }
   $("list").innerHTML = html; $("kosong").hidden = n > 0;
 }
@@ -105,7 +106,8 @@ function infoTarget() {
     case "hp": return ["Nomor HP Tujuan", "Contoh: 081234567890", `Nomor ${w} yang akan diisi paket data.`, "tel"];
     case "wallet": return [`Nomor HP Terdaftar di ${w}`, "Contoh: 081234567890", `Nomor HP akun ${w} kamu.`, "tel"];
     case "pln": return ["Nomor Meter / ID Pelanggan PLN", "Contoh: 12345678901", "11–12 digit, tertera di meteran listrik atau struk token sebelumnya.", "numeric"];
-    default: return [w === "Mobile Legends" ? "ID Game (Server)" : "ID Game", w === "Mobile Legends" ? "Contoh: 12345678 (1234)" : "Contoh: 123456789", "Cek ID di profil akun game kamu.", "text"];
+    default: if (w === "Roblox") return ["Username Roblox", "Contoh: primagamer123", "Kode voucher dikirim lewat WhatsApp setelah pembayaran.", "text"];
+      return [w === "Mobile Legends" ? "ID Game (Server)" : "ID Game", w === "Mobile Legends" ? "Contoh: 12345678 (1234)" : "Contoh: 123456789", "Cek ID di profil akun game kamu.", "text"];
   }
 }
 function renderBayar() {
