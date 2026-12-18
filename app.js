@@ -75,6 +75,8 @@ function renderList() {
     if (g) html += `<h4 class="grup">${g}</h4>`;
     html += `<div class="paket">${isi.map(([nama, harga]) => { const promo = promoPaket(kat.id, harga); return `<button type="button" class="pk${promo ? " promo" : ""}" data-n="${nama}" data-h="${harga}"><span>${kat.id === "game" && nama.endsWith(" Diamond") ? nama.replace(" Diamond", "") + IKON_DIAMOND : kat.id === "game" && nama.endsWith(" UC") ? nama + IKON_UC : kat.id === "game" && nama.startsWith("Voucher") ? nama.replace("Voucher Rp", "IDR ") + IKON_ROBUX : nama}</span>${promo ? `<b>${hargaPromo(harga, promo)}<s>${harga}</s></b><em>-${promo.diskon}%</em>` : `<b>${harga}</b><i>Pilih →</i>`}</button>` }).join("")}</div>`;
   }
+  const tc = typeof TATA_CARA !== "undefined" && TATA_CARA[sub];
+  if (tc && kat.id === "game") html += `<details class="tatacara" open><summary>📖 ${tc.judul}</summary><ol>${tc.langkah.map(l => `<li>${l}</li>`).join("")}</ol></details>`;
   $("list").innerHTML = html; $("kosong").hidden = n > 0;
 }
 function pilihKategori(id, scroll) {

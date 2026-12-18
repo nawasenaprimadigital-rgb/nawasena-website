@@ -69,6 +69,22 @@ const GAME = {
   ]
 };
 
+/* Tata cara per produk (ditampilkan di bawah daftar harga). */
+const TATA_CARA = {
+  "Roblox": {
+    judul: "Tata Cara Redeem Gift Card Roblox",
+    langkah: [
+      'Login akun Roblox anda (<a href="https://www.roblox.com/" target="_blank" rel="noopener">roblox.com</a>).',
+      'Buka halaman <a href="https://www.roblox.com/gamecards/redeem" target="_blank" rel="noopener">roblox.com/gamecards/redeem</a>.',
+      'Masukkan Kode PIN anda, lalu pilih <b>"Redeem"</b>.',
+      'Buka halaman <a href="https://www.roblox.com/premium/membership" target="_blank" rel="noopener">roblox.com/premium/membership</a> (untuk membeli membership) atau <a href="https://www.roblox.com/upgrades/robux" target="_blank" rel="noopener">roblox.com/upgrades/robux</a> (untuk membeli Robux).',
+      'Pilih produk yang anda inginkan (membership/Robux).',
+      'Pilih <b>"Redeem Roblox Card"</b> lalu pilih <b>"Continue"</b>.',
+      'Pilih <b>"Submit Order"</b>. Jangan memasukkan kembali kode PIN anda jika anda sudah melakukan redeem sebelumnya.'
+    ]
+  }
+};
+
 /* Promo harian otomatis (mengikuti hari & jam WIB).
    hari: Minggu, Senin, Selasa, Rabu, Kamis, Jumat, Sabtu
    kategori: "game", "data", "ewallet", "pln"
